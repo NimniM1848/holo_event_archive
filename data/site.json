@@ -1,0 +1,6 @@
+{
+ "_note": "title は仮のサイト名。base_url は公開先が決まったら入れる（例: https://example.github.io/repo/ ）。空の間は canonical・sitemap.xml・パンくずの構造化データを出さない。contact_x は「このサイトについて」の連絡先。",
+ "title": "ホロライブ箱企画 配信まとめ",
+ "base_url": "https://nimnim1848.github.io/holo_event_archive/",
+ "contact_x": "Laniakea_bloom"
+}

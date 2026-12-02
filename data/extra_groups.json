@@ -1,0 +1,6 @@
+{
+ "_note": "チャンネルIDごとに、主たるグループ(channels.json の group)のほかに所属するグループを書く。絞り込みのボタンにだけ効き、並び順と表示名の先頭は主たるグループのまま。値は build_site.py の GROUPS のid。",
+ "extra_groups": {
+  "UCdn5BQ06XqgXoAxIhbqw5Rg": ["gamers"]
+ }
+}

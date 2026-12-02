@@ -1,0 +1,13 @@
+site/
+data/raw/
+data/*.tmp
+__pycache__/
+*.pyc
+.env
+.env.*
+apikey.env
+*.env
+HANDOFF*.md
+OPERATIONS.md
+holo-event-candidates.md
+review/

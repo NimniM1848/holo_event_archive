@@ -1,0 +1,1980 @@
+{
+ "_note": "手で編集する。日付は日本時間。start/end は本編、prep_start は準備の開始日。check は期間の裏付け: level が official(会社の公式ページ)か talent(タレントの配信概要欄)。無いものは非公式の情報と集めた配信だけ。official_checked は会社の公式ページで確認できたもの。participants は収集結果を見て追加する。",
+ "games": {
+  "minecraft": {
+   "ja": "Minecraft",
+   "topics": [
+    "minecraft"
+   ],
+   "title_words": [
+    "minecraft",
+    "マイクラ",
+    "マインクラフト"
+   ]
+  },
+  "ark": {
+   "ja": "ARK",
+   "topics": [
+    "ark"
+   ],
+   "title_words": [
+    "ark"
+   ]
+  },
+  "rust": {
+   "ja": "RUST",
+   "topics": [
+    "rust"
+   ],
+   "title_words": [
+    "rust"
+   ]
+  },
+  "gta": {
+   "ja": "GTA",
+   "topics": [
+    "gta5",
+    "gta"
+   ],
+   "title_words": [
+    "gta",
+    "grand theft auto",
+    "ホロスサントス"
+   ]
+  },
+  "mariokart": {
+   "ja": "マリオカート",
+   "topics": [
+    "mario_kart"
+   ],
+   "title_words": [
+    "マリオカート",
+    "マリカ",
+    "mario kart",
+    "mariokart"
+   ]
+  },
+  "pokemon": {
+   "ja": "ポケットモンスター",
+   "topics": [
+    "pokemon"
+   ],
+   "title_words": [
+    "ポケモン",
+    "pokemon",
+    "pokémon",
+    "剣盾"
+   ]
+  },
+  "splatoon": {
+   "ja": "スプラトゥーン",
+   "topics": [
+    "splatoon"
+   ],
+   "title_words": [
+    "スプラトゥーン",
+    "スプラ",
+    "splatoon"
+   ]
+  },
+  "animalcrossing": {
+   "ja": "あつまれ どうぶつの森",
+   "topics": [
+    "animal_crossing"
+   ],
+   "title_words": [
+    "どうぶつの森",
+    "あつ森",
+    "animal crossing"
+   ]
+  },
+  "asobitaizen": {
+   "ja": "世界のアソビ大全51",
+   "topics": [
+    "51_worldwide_games",
+    "clubhouse51"
+   ],
+   "title_words": [
+    "アソビ大全",
+    "ヨット"
+   ]
+  },
+  "mahjong": {
+   "ja": "麻雀",
+   "topics": [
+    "mahjong"
+   ],
+   "title_words": [
+    "麻雀",
+    "mahjong"
+   ]
+  },
+  "sf6": {
+   "ja": "ストリートファイター6",
+   "topics": [
+    "street_fighter"
+   ],
+   "title_words": [
+    "ストリートファイター",
+    "スト6",
+    "sf6",
+    "street fighter"
+   ]
+  },
+  "pawapuro": {
+   "ja": "パワプロ 栄冠ナイン",
+   "topics": [
+    "power_pros",
+    "pawapuro"
+   ],
+   "title_words": [
+    "パワプロ",
+    "栄冠ナイン"
+   ]
+  },
+  "ff14": {
+   "ja": "FINAL FANTASY XIV",
+   "topics": [
+    "ff14",
+    "final_fantasy_xiv",
+    "final_fantasy_online"
+   ],
+   "title_words": [
+    "ff14",
+    "ffxiv",
+    "final fantasy xiv"
+   ]
+  },
+  "mariotennis": {
+   "ja": "マリオテニス",
+   "topics": [
+    "mario_tennis",
+    "mario_sports"
+   ],
+   "title_words": [
+    "マリオテニス",
+    "mario tennis"
+   ]
+  },
+  "puyotet": {
+   "ja": "ぷよぷよテトリス",
+   "topics": [
+    "puyo_puyo_tetris",
+    "puyo_puyo"
+   ],
+   "title_words": [
+    "ぷよテト",
+    "ぷよぷよ"
+   ]
+  },
+  "multi": {
+   "ja": "複数のゲーム",
+   "topics": [],
+   "title_words": []
+  }
+ },
+ "events": [
+  {
+   "id": "server-initial",
+   "ja": "初期サーバー",
+   "frame": "permanent",
+   "game": "minecraft",
+   "start": "2018-12-15",
+   "end": "2019-10-11",
+   "prep_start": null,
+   "from_at": "2018-12-15T00:00:00+09:00",
+   "to_at": "2019-10-12T00:00:00+09:00",
+   "closed": true,
+   "hashtags": [],
+   "keywords": [],
+   "participants": [],
+   "host": null,
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ],
+   "note": "開会式の日から2代目の鯖の前日まで",
+   "exclude_channels": [
+    "UC3OH5FKQ3qtl4uRme_vZTgA"
+   ]
+  },
+  {
+   "id": "server-old",
+   "ja": "旧ホロ鯖",
+   "frame": "permanent",
+   "game": "minecraft",
+   "start": "2019-10-12",
+   "end": "2025-02-03",
+   "prep_start": null,
+   "from_at": "2019-10-12T00:00:00+09:00",
+   "to_at": "2025-02-03T18:00:00+09:00",
+   "closed": true,
+   "hashtags": [],
+   "keywords": [],
+   "participants": [],
+   "host": null,
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://www.inside-games.jp/article/2025/02/03/163955.html"
+   ],
+   "note": "2025-02-03 18時の新サーバー稼働まで。以後もタイトルに旧鯖とある配信はこちら",
+   "exclude_channels": [
+    "UC3OH5FKQ3qtl4uRme_vZTgA"
+   ]
+  },
+  {
+   "id": "server-new",
+   "ja": "新ホロ鯖",
+   "frame": "permanent",
+   "game": "minecraft",
+   "start": "2025-02-03",
+   "end": null,
+   "prep_start": null,
+   "from_at": "2025-02-03T18:00:00+09:00",
+   "to_at": null,
+   "closed": false,
+   "hashtags": [],
+   "keywords": [],
+   "participants": [],
+   "host": null,
+   "official_checked": false,
+   "sources": [
+    "https://www.inside-games.jp/article/2025/02/03/163955.html"
+   ],
+   "note": "数年後に新しいサーバーができた場合、名称が変わる可能性がある。UNIT B(デビュー前)の配信は載せない(exclude_channels)",
+   "exclude_channels": [
+    "UC3OH5FKQ3qtl4uRme_vZTgA"
+   ]
+  },
+  {
+   "id": "holocraft-opening-2018",
+   "ja": "ホロライブクラフト開会式",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2018-12-15",
+   "end": "2018-12-15",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ホロライブクラフト"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ]
+  },
+  {
+   "id": "holosaba-kyusai-2019",
+   "ja": "ホロ鯖救済企画",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2019-09-01",
+   "end": "2019-09-01",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖救済"
+   ],
+   "keywords": [
+    "ホロ鯖救済"
+   ],
+   "participants": [],
+   "host": "さくらみこ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%BB%AA%A5%A2%A1%BC%A5%AB%A5%A4%A5%D62019%C7%AF%B0%CA%C1%B0%A1%DAMinecraft%A1%DB",
+    "https://www.v-souko.com/hololive-minecraft-history/"
+   ]
+  },
+  {
+   "id": "new-server-opening-2019",
+   "ja": "新ホロライブサーバ開村式",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2019-10-12",
+   "end": "2019-10-12",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "開村式",
+    "新ホロ鯖",
+    "新しいホロ鯖",
+    "ホロライブ鯖が新しく"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ],
+   "note": "判定の語は実際の配信タイトルから追加"
+  },
+  {
+   "id": "onigokko-halloween-2019",
+   "ja": "ホロ鯖鬼ごっこ in ハロウィン洋館",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2019-11-03",
+   "end": "2019-11-03",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ハロウィン洋館",
+    "ホロ鯖鬼ごっこ"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ]
+  },
+  {
+   "id": "undokai-2020",
+   "ja": "ホロライブ大運動会",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2020-11-21",
+   "end": "2020-11-21",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロライブ運動会"
+   ],
+   "keywords": [
+    "ホロライブ大運動会",
+    "ホロライブ運動会"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=m9K167jBLJo",
+    "by": "Sakura Miko"
+   }
+  },
+  {
+   "id": "akukin-relay-2021",
+   "ja": "AKUKIN本社建設リレー",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2021-01-25",
+   "end": "2021-01-25",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "本社建設リレー"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ]
+  },
+  {
+   "id": "usaken-natsumatsuri-2021",
+   "ja": "うさ建夏祭り",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2021-06-27",
+   "end": "2021-06-27",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "うさ建夏祭り"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://www.inside-games.jp/article/2025/02/03/163955.html"
+   ],
+   "note": "のちの「ホロ鯖夏祭り」",
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=37YNx2Gag4g",
+    "by": "Shishiro Botan"
+   }
+  },
+  {
+   "id": "en-portal-relay-2021",
+   "ja": "ホロ鯖ENポータルリレー",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2021-08-21",
+   "end": "2021-08-21",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#HOLOserverPORTAL"
+   ],
+   "keywords": [
+    "ENポータルリレー",
+    "HOLOserverPORTAL"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ]
+  },
+  {
+   "id": "id-grand-open-relay-2021",
+   "ja": "holoIDサーバ グランドオープン記念リレー",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2021-10-08",
+   "end": "2021-10-08",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#holoIDServerGORelay"
+   ],
+   "keywords": [
+    "グランドオープン記念リレー",
+    "holoID Construction",
+    "holoID Server Grand Opening"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ],
+   "note": "判定の語は実際の配信タイトルから追加"
+  },
+  {
+   "id": "undokai-2021",
+   "ja": "ホロライブ大運動会2021",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2021-11-06",
+   "end": "2021-11-06",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロライブ運動会2021"
+   ],
+   "keywords": [
+    "ホロライブ大運動会",
+    "ホロライブ運動会"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=sgmJGFrmRmI",
+    "by": "Sakura Miko"
+   }
+  },
+  {
+   "id": "rust-2022-s1",
+   "ja": "ホロ鯖RUST Season1",
+   "frame": "server",
+   "game": "rust",
+   "start": "2022-07-15",
+   "end": "2022-08-04",
+   "prep_start": "2022-07-15",
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖RUST"
+   ],
+   "keywords": [
+    "ホロ鯖RUST",
+    "holoRUST"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/Rust"
+   ],
+   "note": "開始日は期間内の最初のRUST配信(2022-07-15)から決めた。公式告知は未確認",
+   "game_is_enough": true
+  },
+  {
+   "id": "id-gate-relay-2022",
+   "ja": "IDゲート建設リレー・ポータル開通式",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2022-07-17",
+   "end": "2022-07-17",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロIDポータル制作リレー"
+   ],
+   "keywords": [
+    "IDゲート",
+    "ポータル開通式",
+    "ポータル制作リレー",
+    "ポータル作りリレー",
+    "ポータル開通"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ],
+   "note": "判定の語は実際の配信タイトルから追加"
+  },
+  {
+   "id": "rust-2022-s2",
+   "ja": "ホロ鯖RUST Season2",
+   "frame": "server",
+   "game": "rust",
+   "start": "2022-08-09",
+   "end": "2022-09-01",
+   "prep_start": "2022-08-09",
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖RUST",
+    "#ホロRUSTチーム戦"
+   ],
+   "keywords": [
+    "ホロ鯖RUST",
+    "holoRUST"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/Rust"
+   ],
+   "game_is_enough": true,
+   "note": "開始日は配信タイトル(シーズン2開幕)を見て8/9とした。候補一覧の出典では8/5"
+  },
+  {
+   "id": "holoid-cup-2022",
+   "ja": "holoID CUP 2022",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2022-08-16",
+   "end": "2022-08-16",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "holoID CUP",
+    "holoIDCup"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": true,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ],
+   "check": {
+    "level": "official",
+    "what": "開催日(8/16)",
+    "url": "https://hololive.hololivepro.com/en/news/20220815-03",
+    "by": "COVER"
+   }
+  },
+  {
+   "id": "natsumatsuri-2022",
+   "ja": "ホロ鯖夏祭り(2022)",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2022-08-29",
+   "end": "2022-08-29",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ホロ鯖夏祭り"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://www.inside-games.jp/article/2025/02/03/163955.html"
+   ]
+  },
+  {
+   "id": "rust-2022-s3",
+   "ja": "ホロ鯖RUST Season3",
+   "frame": "server",
+   "game": "rust",
+   "start": "2022-09-07",
+   "end": "2022-10-05",
+   "prep_start": "2022-09-07",
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖RUST",
+    "#ホロRUSTチーム戦"
+   ],
+   "keywords": [
+    "ホロ鯖RUST",
+    "holoRUST"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/Rust"
+   ],
+   "game_is_enough": true
+  },
+  {
+   "id": "rust-2022-s4",
+   "ja": "ホロ鯖RUST Season4",
+   "frame": "server",
+   "game": "rust",
+   "start": "2022-10-06",
+   "end": "2022-11-03",
+   "prep_start": "2022-10-06",
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖RUST"
+   ],
+   "keywords": [
+    "ホロ鯖RUST",
+    "holoRUST"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/Rust"
+   ],
+   "game_is_enough": true
+  },
+  {
+   "id": "undokai-2022",
+   "ja": "ホロライブ大運動会2022",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2022-11-06",
+   "end": "2022-11-06",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロライブ運動会2022"
+   ],
+   "keywords": [
+    "ホロライブ大運動会",
+    "ホロライブ運動会"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=mQdbZerlO7k",
+    "by": "Shirakami Fubuki"
+   }
+  },
+  {
+   "id": "dorokei-2023",
+   "ja": "ホロドロケイ holoXからの挑戦状",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2023-04-29",
+   "end": "2023-04-29",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロドロケイ"
+   ],
+   "keywords": [
+    "ホロドロケイ"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "holoid-cup-2023",
+   "ja": "holoID CUP 2023",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2023-08-13",
+   "end": "2023-08-13",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#holoIDCup2023"
+   ],
+   "keywords": [
+    "holoID CUP",
+    "holoIDCup"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://hololivetoday.com/news-list/hololive-indonesia-hosts-second-ever-holoid-cup-in-2023"
+   ]
+  },
+  {
+   "id": "natsumatsuri-2023",
+   "ja": "ホロ鯖夏祭り2023",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2023-08-29",
+   "end": "2023-08-29",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖夏祭り2023"
+   ],
+   "keywords": [
+    "ホロ鯖夏祭り"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://www.inside-games.jp/article/2025/02/03/163955.html"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=6y4NPnxo2as",
+    "by": "Himemori Luna"
+   }
+  },
+  {
+   "id": "nekoneko-island-1",
+   "ja": "ねこねこあいらんど(第1回)",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2023-09-29",
+   "end": "2023-09-29",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#泥棒建設"
+   ],
+   "keywords": [
+    "ねこねこあいらんど"
+   ],
+   "participants": [],
+   "host": "猫又おかゆ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://www.inside-games.jp/article/2025/02/03/163955.html"
+   ]
+  },
+  {
+   "id": "undokai-2023",
+   "ja": "ホロライブ大運動会2023",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2023-11-04",
+   "end": "2023-11-04",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロライブ大運動会2023"
+   ],
+   "keywords": [
+    "ホロライブ大運動会",
+    "ホロライブ運動会"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=zpu1N5XqLps",
+    "by": "Aki Rosenthal"
+   }
+  },
+  {
+   "id": "dorokei-2024",
+   "ja": "ホロドロケイ2024 エデンholoXランドからの脱出",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2024-04-28",
+   "end": "2024-05-02",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロドロケイ2024"
+   ],
+   "keywords": [
+    "ホロドロケイ"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "note": "5/2は後夜祭"
+  },
+  {
+   "id": "hardcore-2024",
+   "ja": "ホロ鯖ハードコアマイクラ",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2024-05-13",
+   "end": "2024-05-20",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖ハードコアマイクラ"
+   ],
+   "keywords": [
+    "ハードコアマイクラ"
+   ],
+   "participants": [],
+   "host": "兎田ぺこら",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD",
+    "https://www.inside-games.jp/article/2025/12/09/174894.html"
+   ],
+   "note": "終了日はタレントの概要欄の「5月13日~20日」による",
+   "check": {
+    "level": "talent",
+    "what": "開催期間(5/13〜5/20)",
+    "url": "https://www.youtube.com/watch?v=pEnYz0b6xno",
+    "by": "Houshou Marine"
+   }
+  },
+  {
+   "id": "ark-2024",
+   "ja": "ホロライブARK(ホロARK)",
+   "frame": "server",
+   "game": "ark",
+   "start": "2024-07-23",
+   "end": "2024-07-31",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロARK"
+   ],
+   "keywords": [
+    "ホロARK"
+   ],
+   "participants": [],
+   "host": "兎田ぺこら",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://www.inside-games.jp/article/2024/07/22/157627.html",
+    "https://www.arksurvivalevolved1171.com/hololiveark/",
+    "https://seesaawiki.jp/hololivetv/d/%B4%FC%B4%D6%B8%C2%C4%EA%A5%DB%A5%ED%A5%B5%A1%BC%A5%D02024%C7%AF7%B7%EE%A1%DAARK%A1%DB"
+   ],
+   "game_is_enough": true,
+   "check": {
+    "level": "talent",
+    "what": "開催期間(予定)",
+    "url": "https://www.youtube.com/watch?v=6nTNlhJGmu4",
+    "by": "Amane Kanata"
+   }
+  },
+  {
+   "id": "holoid-cup-2024",
+   "ja": "holoID CUP 2024",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2024-08-11",
+   "end": "2024-08-11",
+   "prep_start": "2024-08-08",
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "holoID CUP",
+    "holoIDCup"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://hololivetoday.com/news-list/hololive-indonesia-holo-id-cup-2024-returns"
+   ],
+   "note": "練習は8/8"
+  },
+  {
+   "id": "enreco-1",
+   "ja": "ENigmatic Recollection 第一章",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2024-09-01",
+   "end": "2024-09-08",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ENreco"
+   ],
+   "keywords": [
+    "ENigmatic Recollection",
+    "ENreco"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD",
+    "https://hololive.wiki/wiki/Hololive_Production/History"
+   ]
+  },
+  {
+   "id": "holo-gta-2024",
+   "ja": "ホロライブGTA(ホロスサントス)",
+   "frame": "server",
+   "game": "gta",
+   "start": "2024-09-17",
+   "end": "2024-09-23",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#holoGTA"
+   ],
+   "keywords": [
+    "holoGTA",
+    "ホロライブGTA",
+    "ホロGTA"
+   ],
+   "participants": [],
+   "host": "さくらみこ・星街すいせい",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://www.4gamer.net/games/760/G076029/20240915010/",
+    "https://www.moguravr.com/hololivegta/",
+    "https://www.inside-games.jp/article/2024/09/17/159524.html",
+    "https://dengekionline.com/article/202409/17790"
+   ],
+   "game_is_enough": true,
+   "check": {
+    "level": "talent",
+    "what": "開催期間",
+    "url": "https://www.youtube.com/watch?v=UJXn_kfNfWk",
+    "by": "Sakura Miko"
+   }
+  },
+  {
+   "id": "rust-2025-spring",
+   "ja": "ホロライブRUSTサーバー(25春)",
+   "frame": "server",
+   "game": "rust",
+   "start": "2025-04-19",
+   "end": "2025-05-03",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#holoRUST"
+   ],
+   "keywords": [
+    "holoRUST"
+   ],
+   "participants": [],
+   "host": "兎田ぺこら・AZKi",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/Rust",
+    "https://www.animatetimes.com/news/details.php?id=1746020994",
+    "https://dengekionline.com/article/202505/41190",
+    "https://hololive-tsuushin.com/last-schedule/rustholo/"
+   ],
+   "note": "PvE 〜4/28、PvP 5/2〜5/3",
+   "game_is_enough": true,
+   "check": {
+    "level": "talent",
+    "what": "PvPの日程(5/2〜5/3)。PvEの期間は未確認",
+    "url": "https://www.youtube.com/watch?v=1AfUpwBNRLQ",
+    "by": "La+ Darknesss"
+   }
+  },
+  {
+   "id": "tsuri-gw-2025",
+   "ja": "ホロ鯖GW釣り大会",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2025-05-03",
+   "end": "2025-05-03",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "GW釣り大会"
+   ],
+   "participants": [],
+   "host": "大神ミオ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB",
+    "https://seesaawiki.jp/hololive_evnts_matome/d/%A5%DB%A5%ED%A5%C9%A5%E9%A5%B4%A5%F3%A5%DE%A5%A4%A5%AF%A5%E9"
+   ]
+  },
+  {
+   "id": "enreco-2",
+   "ja": "ENigmatic Recollection 第二章「The Chains of Fate」",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2025-05-04",
+   "end": "2025-05-11",
+   "prep_start": "2025-05-02",
+   "closed": true,
+   "hashtags": [
+    "#ENreco"
+   ],
+   "keywords": [
+    "ENigmatic Recollection",
+    "ENreco"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://virtualyoutuber.fandom.com/wiki/Hololive",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "note": "5/2に導入配信"
+  },
+  {
+   "id": "kinsaku-1",
+   "ja": "ホロ金策サバイバル(第1回)",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2025-06-09",
+   "end": "2025-06-13",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロ金策サバイバル"
+   ],
+   "keywords": [
+    "金策サバイバル"
+   ],
+   "participants": [],
+   "host": "獅白ぼたん",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://dengekionline.com/article/202506/43363",
+    "https://www.animatetimes.com/news/details.php?id=1748945954",
+    "https://www.gamesanpi.com/news/25061001-hololive-goldrushmcraft"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催予定の期間",
+    "url": "https://www.youtube.com/watch?v=zCXaep2U0Hw",
+    "by": "Fuwawa & Mococo Abyssgard"
+   }
+  },
+  {
+   "id": "summer-park-2025",
+   "ja": "ホロ鯖サマーパーク",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2025-08-16",
+   "end": "2025-08-16",
+   "prep_start": "2025-08-09",
+   "closed": true,
+   "hashtags": [
+    "#ホロ鯖サマーパーク"
+   ],
+   "keywords": [
+    "ホロ鯖サマーパーク"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://hololive-tsuushin.com/last-schedule/micra-2/",
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%A5%B5%A1%BC%A5%D0%C2%E7%B7%BF%B4%EB%B2%E8%A1%DAMinecraft%A1%DB"
+   ],
+   "note": "8/9から準備、8/16開園式・花火大会"
+  },
+  {
+   "id": "lamb-vegas-2025",
+   "ja": "ラムベガス(LAMB VEGAS)",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2025-11-29",
+   "end": "2025-11-29",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ラムベガス",
+    "LAMB VEGAS"
+   ],
+   "participants": [],
+   "host": "角巻わため",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://hololive-tsuushin.com/schedule/watame-26/",
+    "https://www.inside-games.jp/article/2025/12/09/174894.html"
+   ]
+  },
+  {
+   "id": "dragon-2025",
+   "ja": "ホロドラゴンマイクラ",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2025-12-08",
+   "end": "2025-12-20",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロドラゴンマイクラ"
+   ],
+   "keywords": [
+    "ホロドラゴンマイクラ"
+   ],
+   "participants": [],
+   "host": "兎田ぺこら",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://hololive-tsuushin.com/last-schedule/pekora-79/",
+    "https://seesaawiki.jp/hololive_evnts_matome/d/%A5%DB%A5%ED%A5%C9%A5%E9%A5%B4%A5%F3%A5%DE%A5%A4%A5%AF%A5%E9"
+   ],
+   "note": "この期間のうち約7日",
+   "check": {
+    "level": "talent",
+    "what": "開催期間(このうち7日前後)",
+    "url": "https://www.youtube.com/watch?v=o44dAQBOKlg",
+    "by": "Usada Pekora"
+   }
+  },
+  {
+   "id": "enreco-3",
+   "ja": "ENigmatic Recollection 第三章「Broken Bonds」",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2026-05-25",
+   "end": "2026-05-30",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ENreco"
+   ],
+   "keywords": [
+    "ENigmatic Recollection",
+    "ENreco"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://x.com/hololive_En/status/2028304298547749225",
+    "https://seesaawiki.jp/hololivetv/d/ENigmatic%20Recollection"
+   ]
+  },
+  {
+   "id": "kinsaku-2",
+   "ja": "ホロ金策サバイバル2",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2026-06-01",
+   "end": "2026-06-05",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロ金策サバイバル2"
+   ],
+   "keywords": [
+    "金策サバイバル"
+   ],
+   "participants": [],
+   "host": "獅白ぼたん",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://www.inside-games.jp/article/2026/05/31/182175.html",
+    "https://sinholosabamatome.livedoor.blog/archives/cat_397188.html"
+   ],
+   "note": "3日目は接続障害で中止",
+   "check": {
+    "level": "talent",
+    "what": "開催予定の期間",
+    "url": "https://www.youtube.com/watch?v=gAas3bTlzuU",
+    "by": "Usada Pekora"
+   }
+  },
+  {
+   "id": "rozecamp-2026",
+   "ja": "AKIROSE CAMP -SURVIVAL BLOOM in ARK-(ロゼキャンARK)",
+   "frame": "server",
+   "game": "ark",
+   "start": "2026-09-04",
+   "end": "2026-09-06",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ロゼキャンARK"
+   ],
+   "keywords": [
+    "ロゼキャン"
+   ],
+   "participants": [],
+   "host": "アキ・ローゼンタール",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://hololive-tsuushin.com/holonews/9-4/",
+    "https://holoindex.com/articles/akirose-camp-survival-bloom-ark"
+   ],
+   "game_is_enough": true,
+   "check": {
+    "level": "talent",
+    "what": "開催期間",
+    "url": "https://www.youtube.com/watch?v=OL2Yz8ouOT0",
+    "by": "Aki Rosenthal"
+   }
+  },
+  {
+   "id": "holosaba-ark-2026",
+   "ja": "ホロ鯖ARK",
+   "frame": "server",
+   "game": "ark",
+   "start": "2026-10-09",
+   "end": "2026-11-08",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロARK",
+    "#ホロ鯖ARK"
+   ],
+   "keywords": [
+    "ホロ鯖ARK",
+    "ホロARK"
+   ],
+   "participants": [],
+   "host": null,
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://holoindex.com/articles/hololive-server-ark-2026",
+    "https://followboard.jp/events/holosaba-ark-2026"
+   ],
+   "game_is_enough": true,
+   "check": {
+    "level": "talent",
+    "what": "開催期間",
+    "url": "https://www.youtube.com/watch?v=k9SsOQrUGCc",
+    "by": "Aki Rosenthal"
+   }
+  },
+  {
+   "id": "holo1gp-2026",
+   "ja": "ホロ1GP",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2026-11-08",
+   "end": "2026-11-08",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ホロ1GP"
+   ],
+   "participants": [],
+   "host": "鷹嶺ルイ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://www.inside-games.jp/article/2026/11/30/191825.html"
+   ]
+  },
+  {
+   "id": "hololive-cup-2019",
+   "ja": "ホロライブ杯",
+   "frame": "tournament",
+   "game": "mariokart",
+   "start": "2019-11-10",
+   "end": "2019-11-10",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ホロライブ杯"
+   ],
+   "participants": [],
+   "host": "さくらみこ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "kentate-2019",
+   "ja": "ホロライブ剣盾トーナメント",
+   "frame": "tournament",
+   "game": "pokemon",
+   "start": "2019-12-01",
+   "end": "2019-12-01",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "剣盾トーナメント"
+   ],
+   "participants": [],
+   "host": "紫咲シオン",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "spla-2019",
+   "ja": "ホロライブスプラ大会",
+   "frame": "tournament",
+   "game": "splatoon",
+   "start": "2019-12-19",
+   "end": "2019-12-19",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ホロライブスプラ大会",
+    "ホロスプラ大会"
+   ],
+   "participants": [],
+   "host": "夏色まつり",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "tsuri-ou-2020",
+   "ja": "ホロライブ釣り王大会",
+   "frame": "tournament",
+   "game": "animalcrossing",
+   "start": "2020-03-22",
+   "end": "2020-03-22",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "釣り王"
+   ],
+   "participants": [],
+   "host": "大神ミオ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "yacht-2020",
+   "ja": "#ホロヨット大会",
+   "frame": "tournament",
+   "game": "asobitaizen",
+   "start": "2020-09-28",
+   "end": "2020-09-28",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロヨット大会"
+   ],
+   "keywords": [
+    "ホロヨット"
+   ],
+   "participants": [],
+   "host": "ロボ子さん・星街すいせい",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "oshogatsu-cup-2021",
+   "ja": "ホロお正月CUP",
+   "frame": "tournament",
+   "game": "mariokart",
+   "start": "2021-01-11",
+   "end": "2021-01-11",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロお正月CUP"
+   ],
+   "keywords": [
+    "ホロお正月CUP"
+   ],
+   "participants": [],
+   "host": "常闇トワ",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=TDr6UcBflT8",
+    "by": "Tokoyami Towa"
+   }
+  },
+  {
+   "id": "oshogatsu-cup-2022",
+   "ja": "ホロお正月CUP2022",
+   "frame": "tournament",
+   "game": "mariokart",
+   "start": "2022-01-07",
+   "end": "2022-01-07",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロお正月CUP2022"
+   ],
+   "keywords": [
+    "ホロお正月CUP"
+   ],
+   "participants": [],
+   "host": "常闇トワ",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "yubi-wo-furu-2023",
+   "ja": "新春運試し!!ゆびをふる大会2023",
+   "frame": "tournament",
+   "game": "pokemon",
+   "start": "2023-01-02",
+   "end": "2023-01-02",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロゆびをふる"
+   ],
+   "keywords": [
+    "ゆびをふる大会"
+   ],
+   "participants": [],
+   "host": "兎田ぺこら",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD",
+    "https://x.com/usadapekora/status/1607376677398773760"
+   ],
+   "note": "判定のタグは実際の配信から追加",
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=HJtvuofMysE",
+    "by": "Usada Pekora"
+   }
+  },
+  {
+   "id": "oshogatsu-cup-2023",
+   "ja": "ホロお正月CUP2023",
+   "frame": "tournament",
+   "game": "mariokart",
+   "start": "2023-01-07",
+   "end": "2023-01-07",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロお正月CUP2023"
+   ],
+   "keywords": [
+    "ホロお正月CUP"
+   ],
+   "participants": [],
+   "host": "常闇トワ",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "spla-2023",
+   "ja": "勝ちたイカ!ホロライブスプラ大会!",
+   "frame": "tournament",
+   "game": "splatoon",
+   "start": "2023-12-09",
+   "end": "2023-12-09",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "勝ちたイカ",
+    "ホロライブスプラ大会"
+   ],
+   "participants": [],
+   "host": "猫又おかゆ・戌神ころね",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=oxplmqKnrmM",
+    "by": "Shirakami Fubuki"
+   }
+  },
+  {
+   "id": "oshogatsu-cup-2024",
+   "ja": "ホロお正月CUP2024",
+   "frame": "tournament",
+   "game": "mariokart",
+   "start": "2024-01-07",
+   "end": "2024-01-08",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロお正月CUP2024"
+   ],
+   "keywords": [
+    "ホロお正月CUP"
+   ],
+   "participants": [],
+   "host": "常闇トワ",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "laplus-zako-1",
+   "ja": "第1回ラプラスマリカ雑魚杯",
+   "frame": "tournament",
+   "game": "mariokart",
+   "start": "2024-02-09",
+   "end": "2024-02-09",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "雑魚杯"
+   ],
+   "participants": [],
+   "host": "ラプラス・ダークネス",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "shishiro-cup-2024",
+   "ja": "獅白杯",
+   "frame": "tournament",
+   "game": "sf6",
+   "start": "2024-03-31",
+   "end": "2024-03-31",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#獅白杯"
+   ],
+   "keywords": [
+    "獅白杯"
+   ],
+   "participants": [],
+   "host": "獅白ぼたん",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=lk0UODAuomw",
+    "by": "Shishiro Botan"
+   }
+  },
+  {
+   "id": "mahjong-team-2024",
+   "ja": "ホロエンジョイ麻雀チーム大会",
+   "frame": "tournament",
+   "game": "mahjong",
+   "start": "2024-04-06",
+   "end": "2024-04-06",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "エンジョイ麻雀",
+    "麻雀チーム大会"
+   ],
+   "participants": [],
+   "host": "博衣こより",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=KIHw-ZQmR2s",
+    "by": "Hakui Koyori"
+   }
+  },
+  {
+   "id": "koshien-2024",
+   "ja": "ホロライブ甲子園(第1回)",
+   "frame": "tournament",
+   "game": "pawapuro",
+   "start": "2024-11-17",
+   "end": "2024-11-17",
+   "prep_start": "2024-10-18",
+   "closed": true,
+   "hashtags": [
+    "#ホロライブ甲子園"
+   ],
+   "keywords": [
+    "ホロライブ甲子園",
+    "ホロ甲子園"
+   ],
+   "participants": [],
+   "host": "博衣こより",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://www.famitsu.com/article/202410/21593"
+   ],
+   "note": "説明会10/18(配信)、ドラフト10/19、本戦11/17",
+   "check": {
+    "level": "talent",
+    "what": "本戦の日",
+    "url": "https://www.youtube.com/watch?v=FwBt4ipaYZ8",
+    "by": "Hakui Koyori"
+   }
+  },
+  {
+   "id": "shinshun-2025",
+   "ja": "ホロ新春ゲーム祭2025",
+   "frame": "tournament",
+   "game": "multi",
+   "start": "2025-01-13",
+   "end": "2025-01-13",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロ新春ゲーム祭"
+   ],
+   "keywords": [
+    "新春ゲーム祭"
+   ],
+   "participants": [],
+   "host": "常闇トワ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=N_3alCPhvMI",
+    "by": "Shirakami Fubuki"
+   }
+  },
+  {
+   "id": "holoxiv-2025",
+   "ja": "#HOLOXIV(討滅戦企画)",
+   "frame": "tournament",
+   "game": "ff14",
+   "start": "2025-05-04",
+   "end": "2025-05-06",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#HOLOXIV"
+   ],
+   "keywords": [
+    "HOLOXIV"
+   ],
+   "participants": [],
+   "host": "白上フブキ・風真いろは",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://game.watch.impress.co.jp/docs/news/2011795.html"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催期間",
+    "url": "https://www.youtube.com/watch?v=lBLnp_3uhLc",
+    "by": "Ichijou Ririka"
+   }
+  },
+  {
+   "id": "koshien-2025",
+   "ja": "ホロライブ甲子園(2025)",
+   "frame": "tournament",
+   "game": "pawapuro",
+   "start": "2025-10-26",
+   "end": "2025-10-26",
+   "prep_start": "2025-08-30",
+   "closed": true,
+   "hashtags": [
+    "#ホロライブ甲子園"
+   ],
+   "keywords": [
+    "ホロライブ甲子園",
+    "ホロ甲子園"
+   ],
+   "participants": [],
+   "host": "博衣こより",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://dengekionline.com/article/images/202508/51087/460909"
+   ],
+   "note": "説明会8/30と本戦10/26は博衣こよりの配信から。候補一覧では日付なし",
+   "check": {
+    "level": "talent",
+    "what": "本戦の日",
+    "url": "https://www.youtube.com/watch?v=jGRE-J7kSOY",
+    "by": "Hakui Koyori"
+   }
+  },
+  {
+   "id": "shinshun-2026",
+   "ja": "ホロ新春ゲーム祭2026",
+   "frame": "tournament",
+   "game": "multi",
+   "start": "2026-01-24",
+   "end": "2026-01-24",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#ホロ新春ゲーム祭"
+   ],
+   "keywords": [
+    "新春ゲーム祭"
+   ],
+   "participants": [],
+   "host": "常闇トワ",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD",
+    "https://www.inside-games.jp/article/2026/01/31/176776.html"
+   ]
+  },
+  {
+   "id": "mariotennis-2026",
+   "ja": "ホロマリオテニス大会",
+   "frame": "tournament",
+   "game": "mariotennis",
+   "start": "2026-03-15",
+   "end": "2026-03-15",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ホロマリオテニス",
+    "マリオテニス大会"
+   ],
+   "participants": [],
+   "host": "兎田ぺこら",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ]
+  },
+  {
+   "id": "shishiro-cup-offline-2026",
+   "ja": "獅白杯オフライン",
+   "frame": "tournament",
+   "game": "sf6",
+   "start": "2026-04-11",
+   "end": "2026-04-12",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [
+    "#獅白杯"
+   ],
+   "keywords": [
+    "獅白杯"
+   ],
+   "participants": [],
+   "host": "獅白ぼたん",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "check": {
+    "level": "talent",
+    "what": "開催日(2日間の1日目)",
+    "url": "https://www.youtube.com/watch?v=e9lGFRF8OqE",
+    "by": "Shishiro Botan"
+   }
+  },
+  {
+   "id": "puyotet-2026",
+   "ja": "ホロぷよテト大会2026",
+   "frame": "tournament",
+   "game": "puyotet",
+   "start": "2026-08-30",
+   "end": "2026-08-30",
+   "prep_start": null,
+   "closed": true,
+   "hashtags": [],
+   "keywords": [
+    "ぷよテト大会"
+   ],
+   "participants": [],
+   "host": "兎田ぺこら",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://seesaawiki.jp/hololivetv/d/%A5%DB%A5%ED%A5%E9%A5%A4%A5%D6%C7%AF%C9%BD"
+   ],
+   "note": "候補一覧では「8/30〜」。終了日は未確認",
+   "check": {
+    "level": "talent",
+    "what": "開催日",
+    "url": "https://www.youtube.com/watch?v=zXllu4lz4kM",
+    "by": "Hakui Koyori"
+   }
+  },
+  {
+   "id": "koshien-2026",
+   "ja": "ホロライブ甲子園2026",
+   "frame": "tournament",
+   "game": "pawapuro",
+   "start": "2026-10-17",
+   "end": "2026-10-18",
+   "prep_start": "2026-08-22",
+   "closed": true,
+   "hashtags": [
+    "#ホロライブ甲子園",
+    "#ホロ甲2026"
+   ],
+   "keywords": [
+    "ホロライブ甲子園",
+    "ホロ甲子園"
+   ],
+   "participants": [],
+   "host": "博衣こより",
+   "confidence": "A",
+   "official_checked": false,
+   "sources": [
+    "https://tinpanblog.com/?p=42916",
+    "https://koubo.jp/article/131808"
+   ],
+   "note": "説明会8/22、ドラフト8/23、本戦10/17〜10/18 判定のタグは実際の配信から追加",
+   "check": {
+    "level": "talent",
+    "what": "本戦の日",
+    "url": "https://www.youtube.com/watch?v=YpHDZs_IMfY",
+    "by": "Hakui Koyori"
+   }
+  },
+  {
+   "id": "nenmatsu-cup-2026",
+   "ja": "ホロ年末CUP2026",
+   "frame": "tournament",
+   "game": "mariokart",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "prep_start": null,
+   "closed": false,
+   "hashtags": [
+    "#ホロ年末CUP2026"
+   ],
+   "keywords": [
+    "ホロ年末CUP"
+   ],
+   "participants": [],
+   "host": "常闇トワ・輪堂千速",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://holoch.blog.jp/archives/31916675.html"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+NOTICE / 帰属表示
+
+1. Holodex
+   このプロジェクトは、Holodex の API とそのコンテンツ（加工したものを含む）を利用しています。
+   データ提供: Holodex  https://holodex.net
+   This project uses the Holodex API and its content (including modified content).
+   Data provided by Holodex: https://holodex.net
+
+2. ライセンスへの言及 / License notice
+   Holodex API の利用は、Holodex が定めるライセンス（Holodex API Documentation の
+   「LICENSE」の項）に従います。
+   Use of the Holodex API is governed by the license set out in the "LICENSE" section of
+   the Holodex API Documentation:
+   https://docs.holodex.net/#section/LICENSE
+
+3. 保証の免責 / Disclaimer of warranties
+   Holodex の API とそのコンテンツについては、上記ライセンスの保証の免責条項が適用されます。
+   Holodex の保証の免責については、上記ライセンスと Holodex (https://holodex.net) を参照してください。
+   The disclaimer of warranties in the license above applies to the Holodex API and its
+   content. See the license above and Holodex (https://holodex.net).
+
+4. 非公式ファンサイトについて
+   このプロジェクトは、ホロライブプロダクションおよびカバー株式会社、各ゲームの権利者、Holodex
+   とは無関係の、非営利の個人によるファンサイトです。
+   This is an unofficial, non-commercial fan project. It is not affiliated with hololive
+   production / COVER Corp., the rights holders of the games, or Holodex.
