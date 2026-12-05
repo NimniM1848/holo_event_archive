@@ -115986,9 +115986,9 @@
    "start_actual": "2026-11-21T03:57:28.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCROQtXcp2loQEmvpe5rhJzQ",
     "UCSjQDxud2HkAO2DVD3lwxmw",
-    "UCROQtXcp2loQEmvpe5rhJzQ"
+    "UCy9mgxB8pn2C4aNK_MPthDQ"
    ]
   },
   "Zsd5ak7ZzmY": {
@@ -116003,9 +116003,9 @@
    "start_actual": "2026-11-21T03:59:10.000Z",
    "topic_id": "minecraft",
    "mentions": [
+    "UCROQtXcp2loQEmvpe5rhJzQ",
     "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCSjQDxud2HkAO2DVD3lwxmw",
-    "UCROQtXcp2loQEmvpe5rhJzQ"
+    "UCSjQDxud2HkAO2DVD3lwxmw"
    ]
   },
   "XcNobZGLrB0": {
@@ -116020,8 +116020,8 @@
    "start_actual": "2026-11-21T03:59:17.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UCROQtXcp2loQEmvpe5rhJzQ",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC8eitCE9Z6EwUCs-VUi1blg"
    ]
   },
@@ -116038,9 +116038,35 @@
    "topic_id": "minecraft",
    "mentions": [
     "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCSjQDxud2HkAO2DVD3lwxmw",
-    "UCy9mgxB8pn2C4aNK_MPthDQ"
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCSjQDxud2HkAO2DVD3lwxmw"
    ]
+  },
+  "WtlGeRnOhSI": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】根性と気合の朝練DAY2🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
+   "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+   "channel_name": "Kazama Iroha",
+   "duration": 3816,
+   "available_at": "2026-12-03T23:00:23.000Z",
+   "start_actual": "2026-12-03T23:00:23.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "gIdOIuCVWTs": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】根性と気合の朝練DAY3🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
+   "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+   "channel_name": "Kazama Iroha",
+   "duration": 7435,
+   "available_at": "2026-12-04T23:01:37.000Z",
+   "start_actual": "2026-12-04T23:01:37.000Z",
+   "topic_id": null,
+   "mentions": []
   }
  }
 }
