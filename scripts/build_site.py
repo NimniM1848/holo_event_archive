@@ -89,6 +89,15 @@ def day(s):
     return date.fromisoformat(s) if s else None
 
 
+def period(e) -> str:
+    """企画の開催期間の表示。開催日が飛び飛びの企画（days）は日付を並べる。"""
+    days = [day(x) for x in e.get("days", []) if day(x) >= (e["d_start"] or date.min)]
+    if not days:
+        return span(e["d_start"], e["d_end"])
+    return "、".join(md(d) if i == 0 or d.year != days[i - 1].year else f"{d.month}月{d.day}日"
+                    for i, d in enumerate(days))
+
+
 def md(d: date) -> str:
     return f"{d.year}年{d.month}月{d.day}日"
 
@@ -238,7 +247,7 @@ def event_card(e, games, root=""):
                  f'alt="" loading="lazy" width="320" height="180">')
         stat += f'<div class="by">画像: {esc(v["talent"]["name"])}の配信</div>'
     return (f'<a class="card" href="{root}events/{esc(e["id"])}/index.html">{thumb}<div class="n">{esc(e["ja"])}</div>'
-            f'<div class="e">{esc(games[e["game"]]["ja"])} ・ {esc(span(e["d_start"], e["d_end"]))}</div>{stat}</a>')
+            f'<div class="e">{esc(games[e["game"]]["ja"])} ・ {esc(period(e))}</div>{stat}</a>')
 
 
 def chips(talents, target=None, bar_id=None):
@@ -337,9 +346,11 @@ def check_note(e) -> str:
 def build_event(site, games, e):
     eid, game = e["id"], games[e["game"]]["ja"]
     people = sorted({v["talent"]["id"]: v["talent"] for v in e["vids"]}.values(), key=talent_sort)
-    facts = [("ゲーム", esc(game)), ("開催期間", esc(span(e["d_start"], e["d_end"])))]
+    facts = [("ゲーム", esc(game)), ("開催期間", esc(period(e)))]
+    if e.get("en"):
+        facts.insert(0, ("英語名", esc(e["en"])))
     if e["d_prep"] and e["d_prep"] < e["d_start"]:
-        facts.append(("準備期間", esc(span(e["d_prep"], e["d_start"] - timedelta(days=1)))))
+        facts.append(("準備期間", esc(e.get("prep_note") or span(e["d_prep"], e["d_start"] - timedelta(days=1)))))
     if e.get("host"):
         facts.append(("主催", esc(e["host"])))
     if e.get("hashtags"):
@@ -355,7 +366,7 @@ def build_event(site, games, e):
             + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts) + "</dl>")
     crumbs = [HOMES[e["frame"]]]
     rel = f"events/{eid}/index.html"
-    desc = (f'{e["ja"]}（{game}、{span(e["d_start"], e["d_end"])}）のホロライブの配信{len(e["vids"])}本を、'
+    desc = (f'{e["ja"]}（{game}、{period(e)}）のホロライブの配信{len(e["vids"])}本を、'
             'タレント別・日付別にまとめた非公式ファンサイトのページ。')
     if not e["vids"]:
         today = datetime.now(JST).date()
@@ -409,7 +420,9 @@ def build_timeline(site, e, people, days):
     eid = e["id"]
     # 本編の期間は配信が無い日も列を作る。それ以外は配信のある日だけ。
     cols = set(days)
-    if e["d_start"] and e["d_end"]:
+    if e.get("days"):
+        cols |= {day(x) for x in e["days"]}
+    elif e["d_start"] and e["d_end"]:
         cols |= {e["d_start"] + timedelta(days=i) for i in range((e["d_end"] - e["d_start"]).days + 1)}
     body = (f'<h1>{esc(e["ja"])} タイムライン</h1>'
             '<p class="sub">左が古い日です。日付は配信を始めた日（日本時間）。サムネイルを押すとYouTubeが開きます。</p>'
@@ -459,7 +472,7 @@ def related_events(e, events, root, match):
     if not rel:
         return ""
     links = "".join(f'<li><a href="{root}events/{esc(x["id"])}/index.html">{esc(x["ja"])}</a> '
-                    f'<span class="mu">{esc(span(x["d_start"], x["d_end"]))}</span></li>'
+                    f'<span class="mu">{esc(period(x))}</span></li>'
                     for x in sorted(rel, key=lambda x: x["d_start"]))
     return f'<h2>この期間のマイクラ企画</h2><ul class="people">{links}</ul>'
 
@@ -471,7 +484,7 @@ def build_permanent(site, games, events, e):
     today = datetime.now(JST).date()
     until = e["d_end"] or today
     head = (f'<h1>{esc(name)}</h1><dl class="facts"><dt>ゲーム</dt><dd>{esc(games[e["game"]]["ja"])}</dd>'
-            f'<dt>期間</dt><dd>{esc(span(e["d_start"], e["d_end"]))}</dd>'
+            f'<dt>期間</dt><dd>{esc(period(e))}</dd>'
             f'<dt>配信</dt><dd>{len(vs)}本 ・ {len({v["talent"]["id"] for v in vs})}人</dd></dl>'
             f'<p class="note">{PERMANENT_NOTE}</p>')
     years = sorted({v["day"].year for v in vs}, reverse=True)
@@ -490,7 +503,7 @@ def build_permanent(site, games, events, e):
     body = head + (f'<h2>年ごとの配信一覧</h2><div class="cards">{cards}</div>'
                    f'<h2>日ごとのタイムライン</h2>{tl_links}' if vs else '<p class="mu">配信が見つかっていません。</p>')
     body += related_events(e, events, "../../", lambda x: e["d_start"] <= x["d_start"] <= until)
-    desc = f'{name}（{span(e["d_start"], e["d_end"])}）のホロライブのマイクラ配信{len(vs)}本を、年別・日別にまとめた非公式ファンサイトのページ。'
+    desc = f'{name}（{period(e)}）のホロライブのマイクラ配信{len(vs)}本を、年別・日別にまとめた非公式ファンサイトのページ。'
     site.page(f"events/{eid}/index.html", name, desc, body, [SERVERS_HOME])
     crumb = (name, f"events/{eid}/index.html")
 
@@ -635,7 +648,7 @@ def build_matrix(site, events, talents, frame):
     talents = {k: t for k, t in talents.items() if any(e["id"] in t["by_event"] for e in cols)}
     order = sorted(talents.values(),
                    key=lambda t: (GROUP_ORDER[t["group"]], -sum(e["id"] in t["by_event"] for e in cols), t["name"].lower()))
-    head = "".join(f'<th title="{esc(e["ja"])}（{esc(span(e["d_start"], e["d_end"]))}）">'
+    head = "".join(f'<th title="{esc(e["ja"])}（{esc(period(e))}）">'
                    f'<a href="{root}events/{esc(e["id"])}/index.html">{esc(e["ja"])}</a></th>' for e in cols)
     rows = ""
     for t in order:

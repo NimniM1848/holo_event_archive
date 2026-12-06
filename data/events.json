@@ -1355,6 +1355,44 @@
    ]
   },
   {
+   "id": "lucky-laboratory",
+   "ja": "ホロ幸運研究所",
+   "en": "holo Lucky Laboratory",
+   "frame": "server",
+   "game": "minecraft",
+   "start": "2026-12-19",
+   "end": "2027-01-16",
+   "prep_start": "2026-12-06",
+   "days": [
+    "2026-12-06",
+    "2026-12-19",
+    "2027-01-16"
+   ],
+   "prep_note": "プレオープン 2026年12月6日",
+   "closed": false,
+   "hashtags": [
+    "#ホロ幸運研究所"
+   ],
+   "keywords": [
+    "ホロ幸運研究所",
+    "holo Lucky Laboratory"
+   ],
+   "participants": [],
+   "host": "水宮枢",
+   "confidence": "B",
+   "official_checked": false,
+   "sources": [
+    "https://www.youtube.com/live/NVurTrUrd2w"
+   ],
+   "note": "本番は2026-12-19と2027-01-16の2日のみ(days)。制作協力: ドズル社。日付はユーザーの記載。告知配信の概要欄には日付の記載なし",
+   "check": {
+    "level": "talent",
+    "what": "プレオープン(12/6)の告知配信。本番の日付は配信の概要欄に記載なし",
+    "url": "https://www.youtube.com/watch?v=NVurTrUrd2w",
+    "by": "Mizumiya Su"
+   }
+  },
+  {
    "id": "hololive-cup-2019",
    "ja": "ホロライブ杯",
    "frame": "tournament",

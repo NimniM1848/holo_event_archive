@@ -115986,9 +115986,9 @@
    "start_actual": "2026-11-21T03:57:28.000Z",
    "topic_id": "minecraft",
    "mentions": [
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UCROQtXcp2loQEmvpe5rhJzQ",
-    "UCSjQDxud2HkAO2DVD3lwxmw",
-    "UCy9mgxB8pn2C4aNK_MPthDQ"
+    "UCSjQDxud2HkAO2DVD3lwxmw"
    ]
   },
   "Zsd5ak7ZzmY": {
@@ -116003,9 +116003,9 @@
    "start_actual": "2026-11-21T03:59:10.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UCROQtXcp2loQEmvpe5rhJzQ",
     "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCSjQDxud2HkAO2DVD3lwxmw"
+    "UCSjQDxud2HkAO2DVD3lwxmw",
+    "UCROQtXcp2loQEmvpe5rhJzQ"
    ]
   },
   "XcNobZGLrB0": {
@@ -116037,9 +116037,9 @@
    "start_actual": "2026-11-21T03:59:27.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCSjQDxud2HkAO2DVD3lwxmw",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCSjQDxud2HkAO2DVD3lwxmw"
+    "UC8eitCE9Z6EwUCs-VUi1blg"
    ]
   },
   "WtlGeRnOhSI": {
@@ -116102,6 +116102,196 @@
    "start_actual": "2026-12-05T13:00:17.000Z",
    "topic_id": "Mario_Kart",
    "mentions": []
+  },
+  "NVurTrUrd2w": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 #ホロ幸運研究所 】マイクラ企画告知配信➕プレ招待【水宮枢/ホロライブ】",
+   "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+   "channel_name": "Mizumiya Su",
+   "duration": 6045,
+   "available_at": "2026-12-06T10:29:14.000Z",
+   "start_actual": "2026-12-06T10:29:14.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
+    "UCQ0UDLQCjY0rmuxCDE38FGg",
+    "UCqm3BQLlJfvkTsX_hvm0UmA",
+    "UCSjQDxud2HkAO2DVD3lwxmw",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCK9V2B22uJYu3N7eR_BT9QA",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg"
+   ]
+  },
+  "Ih8XmSjpYXU": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】holo Luck Laboratory! Maybe the Luck Was the Friends We Met Along the Way...",
+   "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+   "channel_name": "Ninomae Ina'nis",
+   "duration": 4337,
+   "available_at": "2026-12-06T10:57:18.000Z",
+   "start_actual": "2026-12-06T10:57:18.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "Wd-lmGegz2w": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】運をください。【ホロライブ/夏色まつり】",
+   "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+   "channel_name": "Natsuiro Matsuri",
+   "duration": 4174,
+   "available_at": "2026-12-06T10:59:51.000Z",
+   "start_actual": "2026-12-06T10:59:51.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "69q-eT4VJIM": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】ラッキッキーの豪運ヴィヴィ参戦!!【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+   "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+   "channel_name": "Kikirara Vivi",
+   "duration": 5648,
+   "available_at": "2026-12-06T10:59:56.000Z",
+   "start_actual": "2026-12-06T10:59:56.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "mpGH4xVY5ws": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 #ホロ幸運研究所 】枢ちゃん企画、プレ招待で少し遊ばせてもらうよー!!【角巻わため/ホロライブ4期生】",
+   "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
+   "channel_name": "Tsunomaki Watame",
+   "duration": 4292,
+   "available_at": "2026-12-06T11:00:03.000Z",
+   "start_actual": "2026-12-06T11:00:03.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "Dl2lEXv1Lb8": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【Minecraft】ビーター、いい呼び名だなそれ【兎田ぺこら/ホロライブ】#ホロ幸運研究所",
+   "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+   "channel_name": "Usada Pekora",
+   "duration": 4136,
+   "available_at": "2026-12-06T11:00:10.000Z",
+   "start_actual": "2026-12-06T11:00:10.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "2qOZuHpT9cQ": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【Minecraft】#ホロ幸運研究所 でわしより運いいホロメン見つけるのじゃ【ホロライブ/熱千めら】",
+   "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+   "channel_name": "Achichi Mela",
+   "duration": 4158,
+   "available_at": "2026-12-06T11:00:13.000Z",
+   "start_actual": "2026-12-06T11:00:13.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "chlHgC0-EEU": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 #ホロ幸運研究所 】ハッピーになれると噂の世界に招待された!!!うおおおお!!【音乃瀬奏】#ReGLOSS",
+   "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+   "channel_name": "Otonose Kanade",
+   "duration": 4148,
+   "available_at": "2026-12-06T11:00:15.000Z",
+   "start_actual": "2026-12-06T11:00:15.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "M2oxlILgwsU": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】マイクラで運試し!?プレ招待も全力でたのしむぞーー!!!【百灯キョーコ/ホロライブ/アソビ★まわり隊!】",
+   "channel_id": "UCSjQDxud2HkAO2DVD3lwxmw",
+   "channel_name": "Hyakuto Kyoko",
+   "duration": 4152,
+   "available_at": "2026-12-06T11:00:36.000Z",
+   "start_actual": "2026-12-06T11:00:36.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "LGA7ciJ1qBU": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】これなんぞ!!枢の企画にプレ招待!?【尾丸ポルカ/ホロライブ】",
+   "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
+   "channel_name": "Omaru Polka",
+   "duration": 4195,
+   "available_at": "2026-12-06T11:00:39.000Z",
+   "start_actual": "2026-12-06T11:00:39.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "0nLJmJudvR0": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【Minecraft #ホロ幸運研究所】Thank You for The Luck, Guys🍽️ ま、まぁ、幸運なんで任せて🤚【hololive holoro | Anya Melfissa】",
+   "channel_id": "UC727SQYUvx5pDDGQpTICNWg",
+   "channel_name": "Anya Melfissa",
+   "duration": 5299,
+   "available_at": "2026-12-06T11:01:03.000Z",
+   "start_actual": "2026-12-06T11:01:03.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "4UAR1fkgGIs": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 #ホロ幸運研究所 】激YABE幸運になれる優待券を貰ったので行ってきます【ホロライブ/白上フブキ】",
+   "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "channel_name": "Shirakami Fubuki",
+   "duration": 4019,
+   "available_at": "2026-12-06T11:02:12.000Z",
+   "start_actual": "2026-12-06T11:02:12.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
   }
  }
 }

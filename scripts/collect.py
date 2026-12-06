@@ -353,6 +353,9 @@ def judge(ev: dict, game: dict, raw: list, chmap: dict):
             weak = not matched_game and all(h.startswith("desc:") for h in hits)
             status = "pending" if weak else "auto"
         elif matched_game and not early:
+            # days のある企画（開催日が飛び飛び）は、その日だけ同じゲームの配信を候補にする
+            if ev.get("days") and dt.astimezone(JST).date().isoformat() not in ev["days"]:
+                continue
             # 専用サーバーの期間が分かっている企画は、期間内の同じゲームの配信を自動で載せる
             if ev.get("game_is_enough") and ev.get("start"):
                 status, hits = "auto", ["game"]
