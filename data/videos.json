@@ -116049,7 +116049,7 @@
    "title": "【マリオカート8DX】根性と気合の朝練DAY2🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
    "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
    "channel_name": "Kazama Iroha",
-   "duration": 3816,
+   "duration": 3814,
    "available_at": "2026-12-03T23:00:23.000Z",
    "start_actual": "2026-12-03T23:00:23.000Z",
    "topic_id": "Mario_Kart",
@@ -116065,7 +116065,42 @@
    "duration": 7435,
    "available_at": "2026-12-04T23:01:37.000Z",
    "start_actual": "2026-12-04T23:01:37.000Z",
-   "topic_id": null,
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "5N_UFA8K8bM": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】ヨッシーバイクを練習する その3  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+   "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "channel_name": "Shirakami Fubuki",
+   "duration": 10785,
+   "available_at": "2026-12-05T11:01:17.000Z",
+   "start_actual": "2026-12-05T11:01:17.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
+   ]
+  },
+  "Ff81fAtOqQ4": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】コース練習!!【轟はじめ】",
+   "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+   "channel_name": "Todoroki Hajime",
+   "duration": 7794,
+   "available_at": "2026-12-05T13:00:17.000Z",
+   "start_actual": "2026-12-05T13:00:17.000Z",
+   "topic_id": "Mario_Kart",
    "mentions": []
   }
  }
