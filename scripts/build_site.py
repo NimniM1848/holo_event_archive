@@ -35,6 +35,7 @@ JST = timezone(timedelta(hours=9))
 RECENT_EVENTS = 6
 RECENT_VIDEOS = 10
 WD = "月火水木金土日"
+HOME_TAGLINE = "サーバー企画・大会・常設ホロ鯖のライブ配信まとめ"
 FRAMES = {"server": "サーバー企画", "tournament": "大会・対抗戦", "permanent": "常設ホロ鯖"}
 
 # 絞り込みボタンの並び。(id, 表示名, Holodexのgroupの先頭一致・小文字)
@@ -163,6 +164,11 @@ def load(data_dir: Path):
     return ev["games"], events, pub, talents, skipped
 
 
+def latest(vs):
+    """配信の最新の日付（sitemap の lastmod 用）。無ければ None。"""
+    return max((v["day"] for v in vs), default=date.min).isoformat() if vs else None
+
+
 def is_prep(v, e) -> bool:
     return bool(e["d_start"]) and v["day"] < e["d_start"]
 
@@ -188,25 +194,36 @@ class Site:
     def url(self, rel: str) -> str:
         return self.base + urllib.parse.quote(re.sub(r"index\.html$", "", rel))
 
-    def page(self, rel: str, title: str, desc: str, body: str, crumbs=(), scripts=()):
-        """rel は出力先の相対パス。crumbs は [(名前, 相対パス)]（自分より上の階層）。"""
+    def page(self, rel: str, title: str, desc: str, body: str, crumbs=(), scripts=(),
+             label=None, noindex=False, lastmod=None):
+        """rel は出力先の相対パス。crumbs は [(名前, 相対パス)]（自分より上の階層）。
+        label はパンくずの最後の名前（既定は title）。noindex は検索結果に出さないページ
+        （中身を JS で描く同時間帯ビュー）。lastmod は sitemap.xml の最終更新日（YYYY-MM-DD）。"""
         root = "../" * rel.count("/")
         trail = [("トップ", "index.html"), *crumbs]
         seo = ""
         if rel != "index.html":
             links = " › ".join(f'<a href="{root}{p}">{esc(n)}</a>' for n, p in trail)
-            body = f'<div class="crumb">{links} › {esc(title)}</div>\n{body}'
+            body = f'<div class="crumb">{links} › {esc(label or title)}</div>\n{body}'
         if self.base:
             seo = (f'<link rel="canonical" href="{esc(self.url(rel))}">\n'
                    f'<meta property="og:url" content="{esc(self.url(rel))}">')
             if rel != "index.html":
                 items = [{"@type": "ListItem", "position": i + 1, "name": n, "item": self.url(p)}
-                         for i, (n, p) in enumerate([*trail, (title, rel)])]
+                         for i, (n, p) in enumerate([*trail, (label or title, rel)])]
                 ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList",
                                  "itemListElement": items}, ensure_ascii=False).replace("<", "\\u003c")
                 seo += f'\n<script type="application/ld+json">{ld}</script>'
-            self.urls.append(self.url(rel))
-        full = self.title if rel == "index.html" else f"{title} - {self.title}"
+            else:
+                site_ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": self.title,
+                                      "url": self.url(rel), "inLanguage": "ja", "description": desc},
+                                     ensure_ascii=False).replace("<", "\\u003c")
+                seo += f'\n<script type="application/ld+json">{site_ld}</script>'
+            if not noindex:
+                self.urls.append((self.url(rel), lastmod))
+        if noindex:
+            seo += '\n<meta name="robots" content="noindex,follow">'
+        full = f"{self.title} - {HOME_TAGLINE}" if rel == "index.html" else f"{title} - {self.title}"
         text = self.tpl.substitute(
             title=esc(full), description=esc(desc), site_title=esc(self.title), seo=seo, root=root,
             body=body, updated=self.updated,
@@ -295,10 +312,15 @@ def build_top(site, games, events, pub):
             + choice("server", EVENTS_HOME, "マイクラ・ARK・RUST・GTAなどの企画を、企画ごと・タレントごとに見る")
             + choice("tournament", TOURNAMENTS_HOME, "お正月CUP・ホロライブ甲子園などの大会や対抗戦を見る")
             + choice("permanent", SERVERS_HOME, "企画ではない、ふだんのホロ鯖の配信を、鯖ごと・年ごと・日ごとに見る")
-            + '</div><p class="note" style="margin-top:16px"><a href="matrix/index.html">誰がどの企画に参加したか（参加表） →</a></p>')
+            + '</div><p class="note" style="margin-top:16px"><a href="matrix/index.html">誰がどの企画に参加したか（参加表） →</a></p>'
+            + '<h2>このサイトでできること</h2><div class="prose"><ul>'
+              '<li>マイクラ、ARK、RUST、GTA などのサーバー企画ごとに、参加したタレントと配信を一覧できます。</li>'
+              '<li>お正月CUP やホロライブ甲子園などの大会・対抗戦の配信をまとめています。</li>'
+              '<li>企画ではない、ふだんのホロ鯖（初期サーバー・旧ホロ鯖・新ホロ鯖）の配信を、年ごと・日ごとに見られます。</li>'
+              '<li>日ごとの「同時間帯ビュー」で、同じ時間に誰が配信していたかが分かります。</li></ul></div>')
     site.page("index.html", site.title,
               "ホロライブのサーバー企画、大会・対抗戦、常設ホロ鯖のYouTubeライブ配信を、企画別・タレント別にまとめた非公式ファンサイト。",
-              body)
+              body, lastmod=latest(pub))
 
 
 def build_frame_home(site, games, events, pub, frame):
@@ -322,7 +344,8 @@ def build_frame_home(site, games, events, pub, frame):
         xs = [e for e in es if e["game"] == gid]
         if xs:
             body += f'<h3 id="game-{esc(gid)}">{esc(g["ja"])} <span class="mu">（{len(xs)}件）</span></h3>' + cards(xs)
-    site.page(rel, name, f"ホロライブの{name}{len(es)}件の一覧。ゲーム別・企画別にYouTubeライブ配信をまとめています。", body)
+    site.page(rel, name, f"ホロライブの{name}{len(es)}件の一覧。ゲーム別・企画別にYouTubeライブ配信をまとめています。", body,
+              lastmod=latest(videos))
 
 
 def build_servers_home(site, games, events, pub):
@@ -331,7 +354,8 @@ def build_servers_home(site, games, events, pub):
             + recent_videos(pm_pub, perms, "../")
             + f'<h2>鯖ごとに見る</h2><div class="cards">{"".join(event_card(e, games, "../") for e in perms)}</div>')
     site.page(SERVERS_HOME[1], SERVERS_HOME[0],
-              "ホロライブの常設ホロ鯖（初期サーバー・旧ホロ鯖・新ホロ鯖）のマイクラ配信を、鯖ごと・年ごと・日ごとにまとめています。", body)
+              "ホロライブの常設ホロ鯖（初期サーバー・旧ホロ鯖・新ホロ鯖）のマイクラ配信を、鯖ごと・年ごと・日ごとにまとめています。", body,
+              lastmod=latest(pm_pub))
 
 
 def check_note(e) -> str:
@@ -408,12 +432,13 @@ def build_event(site, games, e):
     }
     site.write(f"events/{eid}/data.js",
                "window.EVENT_DATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    site.page(rel, e["ja"], desc, body, crumbs, scripts=["data.js"])
+    site.page(rel, e["ja"], desc, body, crumbs, scripts=["data.js"], lastmod=latest(e["vids"]))
     build_timeline(site, e, people, days)
-    site.page(f"events/{eid}/day/index.html", "同時間帯ビュー",
+    site.page(f"events/{eid}/day/index.html", f'{e["ja"]} 同時間帯ビュー',
               f'{e["ja"]}の配信を日ごとに、タレント×時刻の図で表示。同じ時間に誰が配信していたかが分かります。',
               f'<h1>{esc(e["ja"])} 同時間帯ビュー</h1>' + gantt_body(e["vids"], days, e["d_start"]).replace("{root}", "../../../"),
-              [HOMES[e["frame"]], (e["ja"], f"events/{eid}/index.html")], scripts=["../data.js", "../../../assets/gantt.js"])
+              [HOMES[e["frame"]], (e["ja"], f"events/{eid}/index.html")], scripts=["../data.js", "../../../assets/gantt.js"],
+              label="同時間帯ビュー", noindex=True)
 
 
 def build_timeline(site, e, people, days):
@@ -428,9 +453,9 @@ def build_timeline(site, e, people, days):
             '<p class="sub">左が古い日です。日付は配信を始めた日（日本時間）。サムネイルを押すとYouTubeが開きます。</p>'
             + timeline_table(e["vids"], sorted(cols), "../../../", prep_before=e["d_start"],
                              day_page=lambda d: "../day/index.html"))
-    site.page(f"events/{eid}/timeline/index.html", "タイムライン",
+    site.page(f"events/{eid}/timeline/index.html", f'{e["ja"]} タイムライン',
               f'{e["ja"]}の配信を、タレントごと・日ごとに並べたタイムライン。', body,
-              [HOMES[e["frame"]], (e["ja"], f"events/{eid}/index.html")])
+              [HOMES[e["frame"]], (e["ja"], f"events/{eid}/index.html")], label="タイムライン", lastmod=latest(e["vids"]))
 
 
 PERMANENT_NOTE = ('別のサーバーや個人ワールドだと分かる語がタイトルに無いJPのマイクラ配信は、ホロ鯖の配信とみなしています。'
@@ -504,7 +529,7 @@ def build_permanent(site, games, events, e):
                    f'<h2>日ごとのタイムライン</h2>{tl_links}' if vs else '<p class="mu">配信が見つかっていません。</p>')
     body += related_events(e, events, "../../", lambda x: e["d_start"] <= x["d_start"] <= until)
     desc = f'{name}（{period(e)}）のホロライブのマイクラ配信{len(vs)}本を、年別・日別にまとめた非公式ファンサイトのページ。'
-    site.page(f"events/{eid}/index.html", name, desc, body, [SERVERS_HOME])
+    site.page(f"events/{eid}/index.html", name, desc, body, [SERVERS_HOME], lastmod=latest(vs))
     crumb = (name, f"events/{eid}/index.html")
 
     for y in years:
@@ -519,14 +544,16 @@ def build_permanent(site, games, events, e):
                 + buttons(("day/index.html", "同時間帯ビュー", "誰が同じ時間に配信していたかを、時刻の図で見る"),
                           (f"../timeline/{ms[-1]}/index.html", "タイムライン", "月ごとに、日ごとのサムネイルで見る"))
                 + stream_list(site, f"events/{eid}/{y}", e, yv, "月", opts))
-        site.page(f"events/{eid}/{y}/day/index.html", f"同時間帯ビュー {y}年",
+        site.page(f"events/{eid}/{y}/day/index.html", f"{name} 同時間帯ビュー {y}年",
                   f'{name}の{y}年の配信を日ごとに、タレント×時刻の図で表示。',
                   f'<h1>{esc(name)} 同時間帯ビュー {y}年</h1>'
                   + gantt_body(yv, sorted({v["day"] for v in yv})).replace("{root}", "../../../../"),
                   [SERVERS_HOME, crumb, (f"{y}年", f"events/{eid}/{y}/index.html")],
-                  scripts=["../data.js", "../../../../assets/gantt.js"])
+                  scripts=["../data.js", "../../../../assets/gantt.js"],
+                  label=f"同時間帯ビュー {y}年", noindex=True)
         site.page(f"events/{eid}/{y}/index.html", f"{name} {y}年",
-                  f'{name}の{y}年の配信{len(yv)}本。タレント・月・グループで絞り込めます。', body, [SERVERS_HOME, crumb], scripts=["data.js"])
+                  f'{name}の{y}年の配信{len(yv)}本。タレント・月・グループで絞り込めます。', body, [SERVERS_HOME, crumb], scripts=["data.js"],
+                  lastmod=latest(yv))
 
     for i, m in enumerate(months):
         mv = [v for v in vs if month_key(v["day"]) == m]
@@ -548,8 +575,9 @@ def build_permanent(site, games, events, e):
                 + related_events(e, events, "../../../../",
                                  lambda x: x["d_start"] <= last and (x["d_end"] or today) >= first)
                 + timeline_table(mv, cols, "../../../../", day_page=lambda d: f"../../{d.year}/day/index.html"))
-        site.page(f"events/{eid}/timeline/{m}/index.html", f"タイムライン {y}年{mo}月",
-                  f'{name}の{y}年{mo}月の配信{len(mv)}本を、タレントごと・日ごとに並べたタイムライン。', body, [SERVERS_HOME, crumb])
+        site.page(f"events/{eid}/timeline/{m}/index.html", f"{name} タイムライン {y}年{mo}月",
+                  f'{name}の{y}年{mo}月の配信{len(mv)}本を、タレントごと・日ごとに並べたタイムライン。', body, [SERVERS_HOME, crumb],
+                  label=f"タイムライン {y}年{mo}月", lastmod=latest(mv))
 
 
 def gantt_body(vs, days, prep_before=None):
@@ -637,7 +665,8 @@ def build_talent(site, games, events, t):
     body = f'<h1>{esc(t["name"])}</h1><p class="sub">{esc(label)} ・ {count}企画 ・ {total}本</p>{secs}'
     site.page(f"talents/{t['id']}/index.html", t["name"],
               f'{t["name"]}が参加したホロライブの箱企画{count}件の配信{total}本をまとめた非公式ファンサイトのページ。',
-              body, [("参加表", "matrix/index.html")])
+              body, [("参加表", "matrix/index.html")],
+              lastmod=latest([v for vs in t["by_event"].values() for v in vs]))
 
 
 def build_matrix(site, events, talents, frame):
@@ -712,7 +741,7 @@ def build(data_dir: Path, out: Path):
         shutil.rmtree(out)
     (out / "assets").mkdir(parents=True)
     (out / MARKER).write_text("このフォルダは build_site.py が生成しました。手で編集しても、次の生成で消えます。\n", encoding="utf-8")
-    for name in ("style.css", "app.js", "gantt.js"):
+    for name in ("style.css", "app.js", "gantt.js", "favicon.svg"):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)
     site = Site(conf, out)
 
@@ -734,7 +763,8 @@ def build(data_dir: Path, out: Path):
     if site.base:
         site.write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                   + "".join(f"<url><loc>{esc(u)}</loc></url>\n" for u in site.urls) + "</urlset>\n")
+                   + "".join(f"<url><loc>{esc(u)}</loc>{f'<lastmod>{m}</lastmod>' if m else ''}</url>\n"
+                             for u, m in site.urls) + "</urlset>\n")
     site.write("robots.txt", "User-agent: *\nAllow: /\n"
                + (f"Sitemap: {site.base}sitemap.xml\n" if site.base else ""))
 
