@@ -186,6 +186,7 @@ class Site:
         if self.base and not self.base.endswith("/"):
             self.base += "/"
         self.contact = conf.get("contact_x", "")
+        self.google_verification = conf.get("google_site_verification", "")
         self.out = out
         self.tpl = Template((TEMPLATES / "page.html").read_text(encoding="utf-8"))
         self.updated = datetime.now(JST).strftime("%Y-%m-%d %H:%M JST")
@@ -221,6 +222,8 @@ class Site:
                 seo += f'\n<script type="application/ld+json">{site_ld}</script>'
             if not noindex:
                 self.urls.append((self.url(rel), lastmod))
+        if rel == "index.html" and self.google_verification:
+            seo += f'\n<meta name="google-site-verification" content="{esc(self.google_verification)}">'
         if noindex:
             seo += '\n<meta name="robots" content="noindex,follow">'
         full = f"{self.title} - {HOME_TAGLINE}" if rel == "index.html" else f"{title} - {self.title}"

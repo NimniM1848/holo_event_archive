@@ -1,6 +1,7 @@
 {
- "_note": "title は仮のサイト名。base_url は公開先が決まったら入れる（例: https://example.github.io/repo/ ）。空の間は canonical・sitemap.xml・パンくずの構造化データを出さない。contact_x は「このサイトについて」の連絡先。",
+ "_note": "title は仮のサイト名。base_url は公開先が決まったら入れる（例: https://example.github.io/repo/ ）。空の間は canonical・sitemap.xml・パンくずの構造化データを出さない。contact_x は「このサイトについて」の連絡先。 google_site_verification は Search Console の所有権確認（トップページにだけ出す）。",
  "title": "ホロライブ箱企画 配信まとめ",
  "base_url": "https://nimnim1848.github.io/holo_event_archive/",
- "contact_x": "Laniakea_bloom"
+ "contact_x": "Laniakea_bloom",
+ "google_site_verification": "eAkjV1jCEMZ1Bpk8p-7SGUvgBDz8g5NzVqzqyXK8aCY"
 }
