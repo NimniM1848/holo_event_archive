@@ -116062,7 +116062,7 @@
    "title": "【マリオカート8DX】根性と気合の朝練DAY3🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
    "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
    "channel_name": "Kazama Iroha",
-   "duration": 7435,
+   "duration": 7442,
    "available_at": "2026-12-04T23:01:37.000Z",
    "start_actual": "2026-12-04T23:01:37.000Z",
    "topic_id": "Mario_Kart",
@@ -116080,13 +116080,13 @@
    "start_actual": "2026-12-05T11:01:17.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1uv2Oq6kNxgATlCiez59hw",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCvzGlP9oQwU--Y0r9id_jnA"
    ]
   },
@@ -116103,6 +116103,35 @@
    "topic_id": "Mario_Kart",
    "mentions": []
   },
+  "UV9gZk5z5cE": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】ヨッシーバイクを練習する その4  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+   "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "channel_name": "Shirakami Fubuki",
+   "duration": 11375,
+   "available_at": "2026-12-06T04:36:44.000Z",
+   "start_actual": "2026-12-06T04:36:44.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC5CwaMl1eIgY8h02uZw7u8A"
+   ]
+  },
+  "zfPTp3qTMd4": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】初心者のマリカトレーニングなのら!!!(・o・🍬)ぶぅん【姫森ルーナ/ホロライブ】",
+   "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+   "channel_name": "Himemori Luna",
+   "duration": 21599,
+   "available_at": "2026-12-06T07:58:40.000Z",
+   "start_actual": "2026-12-06T07:58:40.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
   "NVurTrUrd2w": {
    "events": {
     "lucky-laboratory": "auto"
@@ -116115,17 +116144,17 @@
    "start_actual": "2026-12-06T10:29:14.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UCGzTVXqMQHa4AgJVJIVvtDQ",
     "UCQ0UDLQCjY0rmuxCDE38FGg",
     "UCqm3BQLlJfvkTsX_hvm0UmA",
-    "UCSjQDxud2HkAO2DVD3lwxmw",
     "UC727SQYUvx5pDDGQpTICNWg",
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
     "UCK9V2B22uJYu3N7eR_BT9QA",
     "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCWQtYtq9EOB4-I5P-3fh8lA",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg"
+    "UCSjQDxud2HkAO2DVD3lwxmw"
    ]
   },
   "Ih8XmSjpYXU": {
@@ -116291,6 +116320,26 @@
    "topic_id": "minecraft",
    "mentions": [
     "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "RNSmQHNUbaQ": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "★★★ マリカ一緒に練習するホロメン大大大題募集中 ★★★【 #ホロ年末CUP2026 】",
+   "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+   "channel_name": "Nekomata Okayu",
+   "duration": 7254,
+   "available_at": "2026-12-06T13:00:07.000Z",
+   "start_actual": "2026-12-06T13:00:07.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC9LSiN9hXI55svYEBrrK-tw",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
    ]
   }
  }
