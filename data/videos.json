@@ -116081,13 +116081,13 @@
    "topic_id": "Mario_Kart",
    "mentions": [
     "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
     "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UC1uv2Oq6kNxgATlCiez59hw",
     "UC7fk0CB07ly8oSl0aqKkqFg",
     "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
     "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UCvzGlP9oQwU--Y0r9id_jnA"
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
    ]
   },
   "Ff81fAtOqQ4": {
@@ -116097,7 +116097,7 @@
    "title": "【 #ホロ年末CUP2026 】コース練習!!【轟はじめ】",
    "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
    "channel_name": "Todoroki Hajime",
-   "duration": 7794,
+   "duration": 7795,
    "available_at": "2026-12-05T13:00:17.000Z",
    "start_actual": "2026-12-05T13:00:17.000Z",
    "topic_id": "Mario_Kart",
@@ -116110,7 +116110,7 @@
    "title": "【マリオカート8DX】ヨッシーバイクを練習する その4  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
    "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
    "channel_name": "Shirakami Fubuki",
-   "duration": 11375,
+   "duration": 11367,
    "available_at": "2026-12-06T04:36:44.000Z",
    "start_actual": "2026-12-06T04:36:44.000Z",
    "topic_id": "Mario_Kart",
@@ -116144,6 +116144,7 @@
    "start_actual": "2026-12-06T10:29:14.000Z",
    "topic_id": "minecraft",
    "mentions": [
+    "UCqm3BQLlJfvkTsX_hvm0UmA",
     "UC1DCedRgGHBdm81E1llLhOQ",
     "UCK9V2B22uJYu3N7eR_BT9QA",
     "UC8eitCE9Z6EwUCs-VUi1blg",
@@ -116153,7 +116154,6 @@
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
     "UCMwGHR0BTZuLsmjY_NT5Pwg",
     "UCWQtYtq9EOB4-I5P-3fh8lA",
-    "UCqm3BQLlJfvkTsX_hvm0UmA",
     "UCSjQDxud2HkAO2DVD3lwxmw"
    ]
   },
@@ -116334,13 +116334,65 @@
    "start_actual": "2026-12-06T13:00:07.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
+    "UC9LSiN9hXI55svYEBrrK-tw",
     "UC5CwaMl1eIgY8h02uZw7u8A",
     "UCp-5t9SrOQwXMU7iIjQfARg",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC9LSiN9hXI55svYEBrrK-tw",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC7fk0CB07ly8oSl0aqKkqFg"
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
    ]
+  },
+  "-5Zw-24dvBQ": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】本番で走るコース見に行こう!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+   "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+   "channel_name": "Rindo Chihaya",
+   "duration": 10431,
+   "available_at": "2026-12-07T12:00:58.000Z",
+   "start_actual": "2026-12-07T12:00:58.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "_4O9GtWLsd8": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【Minecraft】ホロ鯖でまったりソロマイクラ【宙科そぴあ/ホロライブ/アソビ★まわり隊!】",
+   "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
+   "channel_name": "Sorashina Sopia",
+   "duration": 12199,
+   "available_at": "2026-12-07T12:02:21.000Z",
+   "start_actual": "2026-12-07T12:02:21.000Z",
+   "topic_id": "minecraft",
+   "mentions": []
+  },
+  "TQ81uNRkHR4": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "ちる【 #ホロ年末CUP2026 】コースを覚える練習【轟はじめ】",
+   "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+   "channel_name": "Todoroki Hajime",
+   "duration": 9603,
+   "available_at": "2026-12-07T13:00:14.000Z",
+   "start_actual": "2026-12-07T13:00:14.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "hRh8fGwCHEc": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】根性と気合の朝練DAY4🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
+   "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+   "channel_name": "Kazama Iroha",
+   "duration": 4629,
+   "available_at": "2026-12-07T23:00:46.000Z",
+   "start_actual": "2026-12-07T23:00:46.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
   }
  }
 }
