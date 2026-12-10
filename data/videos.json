@@ -116080,14 +116080,14 @@
    "start_actual": "2026-12-05T11:01:17.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCKMWFR6lAstLa7Vbf5dH7ig",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
     "UC1uv2Oq6kNxgATlCiez59hw",
-    "UCp-5t9SrOQwXMU7iIjQfARg"
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
    ]
   },
   "Ff81fAtOqQ4": {
@@ -116115,8 +116115,8 @@
    "start_actual": "2026-12-06T04:36:44.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UC5CwaMl1eIgY8h02uZw7u8A"
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC7fk0CB07ly8oSl0aqKkqFg"
    ]
   },
   "zfPTp3qTMd4": {
@@ -116144,17 +116144,17 @@
    "start_actual": "2026-12-06T10:29:14.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UCK9V2B22uJYu3N7eR_BT9QA",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
+    "UCQ0UDLQCjY0rmuxCDE38FGg",
     "UCSjQDxud2HkAO2DVD3lwxmw",
     "UCqm3BQLlJfvkTsX_hvm0UmA",
-    "UCWQtYtq9EOB4-I5P-3fh8lA",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCQ0UDLQCjY0rmuxCDE38FGg",
-    "UCGzTVXqMQHa4AgJVJIVvtDQ",
-    "UC727SQYUvx5pDDGQpTICNWg",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UC1DCedRgGHBdm81E1llLhOQ"
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCK9V2B22uJYu3N7eR_BT9QA",
+    "UC8eitCE9Z6EwUCs-VUi1blg"
    ]
   },
   "Ih8XmSjpYXU": {
@@ -116334,12 +116334,12 @@
    "start_actual": "2026-12-06T13:00:07.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC5CwaMl1eIgY8h02uZw7u8A",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UC9LSiN9hXI55svYEBrrK-tw",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg"
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC9LSiN9hXI55svYEBrrK-tw",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
    ]
   },
   "-5Zw-24dvBQ": {
@@ -116349,7 +116349,7 @@
    "title": "【 #ホロ年末CUP2026 】本番で走るコース見に行こう!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
    "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
    "channel_name": "Rindo Chihaya",
-   "duration": 10431,
+   "duration": 10435,
    "available_at": "2026-12-07T12:00:58.000Z",
    "start_actual": "2026-12-07T12:00:58.000Z",
    "topic_id": "Mario_Kart",
@@ -116362,7 +116362,7 @@
    "title": "【Minecraft】ホロ鯖でまったりソロマイクラ【宙科そぴあ/ホロライブ/アソビ★まわり隊!】",
    "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
    "channel_name": "Sorashina Sopia",
-   "duration": 12199,
+   "duration": 12184,
    "available_at": "2026-12-07T12:02:21.000Z",
    "start_actual": "2026-12-07T12:02:21.000Z",
    "topic_id": "minecraft",
@@ -116375,7 +116375,7 @@
    "title": "ちる【 #ホロ年末CUP2026 】コースを覚える練習【轟はじめ】",
    "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
    "channel_name": "Todoroki Hajime",
-   "duration": 9603,
+   "duration": 9606,
    "available_at": "2026-12-07T13:00:14.000Z",
    "start_actual": "2026-12-07T13:00:14.000Z",
    "topic_id": "Mario_Kart",
@@ -116388,7 +116388,7 @@
    "title": "【マリオカート8DX】根性と気合の朝練DAY4🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
    "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
    "channel_name": "Kazama Iroha",
-   "duration": 4629,
+   "duration": 4626,
    "available_at": "2026-12-07T23:00:46.000Z",
    "start_actual": "2026-12-07T23:00:46.000Z",
    "topic_id": "Mario_Kart",
@@ -116417,6 +116417,19 @@
    "duration": 4690,
    "available_at": "2026-12-08T23:00:32.000Z",
    "start_actual": "2026-12-08T23:00:32.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "GwKyUS1rpwQ": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】根性と気合の朝練DAY6🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
+   "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+   "channel_name": "Kazama Iroha",
+   "duration": 4213,
+   "available_at": "2026-12-09T23:00:42.000Z",
+   "start_actual": "2026-12-09T23:00:42.000Z",
    "topic_id": "Mario_Kart",
    "mentions": []
   }
