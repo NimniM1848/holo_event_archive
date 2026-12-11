@@ -116080,14 +116080,14 @@
    "start_actual": "2026-12-05T11:01:17.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "UC1uv2Oq6kNxgATlCiez59hw",
     "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
     "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCKMWFR6lAstLa7Vbf5dH7ig",
-    "UCvzGlP9oQwU--Y0r9id_jnA"
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC1uv2Oq6kNxgATlCiez59hw"
    ]
   },
   "Ff81fAtOqQ4": {
@@ -116144,17 +116144,17 @@
    "start_actual": "2026-12-06T10:29:14.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg",
-    "UCWQtYtq9EOB4-I5P-3fh8lA",
-    "UC727SQYUvx5pDDGQpTICNWg",
-    "UCGzTVXqMQHa4AgJVJIVvtDQ",
     "UCQ0UDLQCjY0rmuxCDE38FGg",
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCK9V2B22uJYu3N7eR_BT9QA",
+    "UC1DCedRgGHBdm81E1llLhOQ",
     "UCSjQDxud2HkAO2DVD3lwxmw",
     "UCqm3BQLlJfvkTsX_hvm0UmA",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCK9V2B22uJYu3N7eR_BT9QA",
-    "UC8eitCE9Z6EwUCs-VUi1blg"
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg"
    ]
   },
   "Ih8XmSjpYXU": {
@@ -116335,11 +116335,11 @@
    "topic_id": "Mario_Kart",
    "mentions": [
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC9LSiN9hXI55svYEBrrK-tw",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
     "UC5CwaMl1eIgY8h02uZw7u8A",
-    "UC9LSiN9hXI55svYEBrrK-tw",
-    "UCvzGlP9oQwU--Y0r9id_jnA"
+    "UCp-5t9SrOQwXMU7iIjQfARg"
    ]
   },
   "-5Zw-24dvBQ": {
@@ -116401,7 +116401,7 @@
    "title": "【 #ホロ年末CUP2026 】マリカ大会練習やるぞおおおお!【百鬼あやめ/ホロライブ】",
    "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
    "channel_name": "Nakiri Ayame",
-   "duration": 4664,
+   "duration": 4653,
    "available_at": "2026-12-08T11:04:47.000Z",
    "start_actual": "2026-12-08T11:04:47.000Z",
    "topic_id": "Mario_Kart",
@@ -116414,7 +116414,7 @@
    "title": "【マリオカート8DX】根性と気合の朝練DAY5🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
    "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
    "channel_name": "Kazama Iroha",
-   "duration": 4690,
+   "duration": 4689,
    "available_at": "2026-12-08T23:00:32.000Z",
    "start_actual": "2026-12-08T23:00:32.000Z",
    "topic_id": "Mario_Kart",
@@ -116430,6 +116430,75 @@
    "duration": 4213,
    "available_at": "2026-12-09T23:00:42.000Z",
    "start_actual": "2026-12-09T23:00:42.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "OURVznQip2k": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【#ホロ年末CUP2026 】マリオカート8 ミオ先輩に教えてもらって脱初心者!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊!】 #ホロライブ #アソビまわり隊  #つづり配達中",
+   "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
+   "channel_name": "Suzuna Tsuzuri",
+   "duration": 7789,
+   "available_at": "2026-12-10T10:01:03.000Z",
+   "start_actual": "2026-12-10T10:01:03.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCp-5t9SrOQwXMU7iIjQfARg"
+   ]
+  },
+  "ZAmj47-yshA": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】練習あるのみ【轟はじめ】",
+   "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
+   "channel_name": "Todoroki Hajime",
+   "duration": 7410,
+   "available_at": "2026-12-10T11:02:20.000Z",
+   "start_actual": "2026-12-10T11:02:20.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
+   ]
+  },
+  "w9NibF88lIc": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオ8DX】いっしょにマリカ練習しよぉぜぇえぇぇええ!@ホロメン!【 #ホロ年末CUP2026 】",
+   "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+   "channel_name": "Sakura Miko",
+   "duration": 8656,
+   "available_at": "2026-12-10T11:02:21.000Z",
+   "start_actual": "2026-12-10T11:02:21.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
+   ]
+  },
+  "9NqIVPs_fng": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】根性と気合の朝練DAY7🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
+   "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+   "channel_name": "Kazama Iroha",
+   "duration": 4017,
+   "available_at": "2026-12-10T23:00:52.000Z",
+   "start_actual": "2026-12-10T23:00:52.000Z",
    "topic_id": "Mario_Kart",
    "mentions": []
   }
