@@ -116080,14 +116080,14 @@
    "start_actual": "2026-12-05T11:01:17.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1uv2Oq6kNxgATlCiez59hw",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC1iA6_NT4mtAcIII6ygrvCw"
+    "UC7fk0CB07ly8oSl0aqKkqFg"
    ]
   },
   "Ff81fAtOqQ4": {
@@ -116144,16 +116144,16 @@
    "start_actual": "2026-12-06T10:29:14.000Z",
    "topic_id": "minecraft",
    "mentions": [
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UCQ0UDLQCjY0rmuxCDE38FGg",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UC727SQYUvx5pDDGQpTICNWg",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
     "UCSjQDxud2HkAO2DVD3lwxmw",
-    "UCQ0UDLQCjY0rmuxCDE38FGg",
-    "UCGzTVXqMQHa4AgJVJIVvtDQ",
-    "UCWQtYtq9EOB4-I5P-3fh8lA",
-    "UCqm3BQLlJfvkTsX_hvm0UmA",
-    "UC727SQYUvx5pDDGQpTICNWg",
-    "UC1DCedRgGHBdm81E1llLhOQ",
     "UCK9V2B22uJYu3N7eR_BT9QA",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCqm3BQLlJfvkTsX_hvm0UmA",
     "UC8eitCE9Z6EwUCs-VUi1blg"
    ]
   },
@@ -116335,11 +116335,11 @@
    "topic_id": "Mario_Kart",
    "mentions": [
     "UC9LSiN9hXI55svYEBrrK-tw",
-    "UC5CwaMl1eIgY8h02uZw7u8A",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCvzGlP9oQwU--Y0r9id_jnA"
+    "UCp-5t9SrOQwXMU7iIjQfARg"
    ]
   },
   "-5Zw-24dvBQ": {
@@ -116509,7 +116509,7 @@
    "title": "【マリオカート8DX】根性と気合の朝練DAY8🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
    "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
    "channel_name": "Kazama Iroha",
-   "duration": 7170,
+   "duration": 7163,
    "available_at": "2026-12-11T23:01:13.000Z",
    "start_actual": "2026-12-11T23:01:13.000Z",
    "topic_id": "Mario_Kart",
@@ -116527,10 +116527,10 @@
    "start_actual": "2026-12-12T11:06:06.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
     "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UC8eitCE9Z6EwUCs-VUi1blg"
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ"
    ]
   },
   "2T1F6qcJ0vg": {
@@ -116545,6 +116545,37 @@
    "start_actual": "2026-12-12T23:00:34.000Z",
    "topic_id": "Mario_Kart",
    "mentions": []
+  },
+  "6HOWjnbjofA": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】本番で走るコース見に行こう!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+   "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+   "channel_name": "Rindo Chihaya",
+   "duration": 10680,
+   "available_at": "2026-12-13T11:59:03.000Z",
+   "start_actual": "2026-12-13T11:59:03.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "TNrmBgEtvq8": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】ヨッシーバイクを練習する その6  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+   "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "channel_name": "Shirakami Fubuki",
+   "duration": 14323,
+   "available_at": "2026-12-13T12:31:53.000Z",
+   "start_actual": "2026-12-13T12:31:53.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
+   ]
   }
  }
 }
