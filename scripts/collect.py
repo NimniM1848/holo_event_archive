@@ -11,7 +11,7 @@
     python3 scripts/collect.py fill-times               # 実開始時刻が未確認の動画をまとめて確認（同時間帯ビュー用）
     python3 scripts/collect.py stats                    # 企画ごとの件数
     python3 scripts/collect.py pending EVENT_ID         # 確認待ちの一覧
-    python3 scripts/collect.py set STATUS EVENT_ID VIDEO_ID [VIDEO_ID ...]
+    python3 scripts/collect.py set STATUS EVENT_ID VIDEO_ID [VIDEO_ID ...]   # STATUS に prep を指定すると「準備として載せる」
 
 判定（STATUS）は「動画 × 企画」ごとに持つ:
     auto       タイトルか概要欄に、企画のハッシュタグか企画名がある。サイトに載せる
@@ -23,6 +23,7 @@
     EN/ID: タイトルに JP鯖などの語がある配信だけ auto
     サーバー企画に載っている配信は、重ねて載せない
     confirmed  人が確定。載せる
+    prep       人が確定。その企画の「準備」の配信として載せる（confirmed と同じく載り、「準備」の印が付く）
     rejected   人が除外。載せない（再収集しても復活しない）
 
 Holodex の GET /videos を、企画の期間（日本時間）× org=Hololive で取る。
@@ -642,17 +643,26 @@ def cmd_pending(eid: str):
 
 
 def cmd_set(status: str, eid: str, ids: list):
-    if status not in STATUSES:
-        sys.exit("STATUS は " + " / ".join(STATUSES))
+    """status が prep のときは、準備として載せる（confirmed にして、その企画の準備の印を付ける）。"""
+    if status not in STATUSES + ("prep",):
+        sys.exit("STATUS は " + " / ".join(STATUSES + ("prep",)))
     _, events = load_events()
     get_event(events, eid)
     videos = load_videos()
     for i in ids:
         # confirmed は、別の企画で拾った動画をこの企画にも載せる指定を兼ねる
-        if i not in videos or (status != "confirmed" and eid not in videos[i]["events"]):
+        if i not in videos or (status not in ("confirmed", "prep") and eid not in videos[i]["events"]):
             print(f"見つからない: {i}")
             continue
-        videos[i]["events"][eid] = status
+        videos[i]["events"][eid] = "confirmed" if status == "prep" else status
+        # 準備の印は、動画ごとに「どの企画の準備か」を持つ。prep 以外に変えたら外す
+        marks = [x for x in videos[i].get("prep", []) if x != eid]
+        if status == "prep":
+            marks.append(eid)
+        if marks:
+            videos[i]["prep"] = marks
+        else:
+            videos[i].pop("prep", None)
     save_videos(videos)
 
 

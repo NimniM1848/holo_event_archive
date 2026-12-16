@@ -14211,7 +14211,7 @@
   },
   "7ctuL5CtFGo": {
    "events": {
-    "oshogatsu-cup-2021": "rejected"
+    "oshogatsu-cup-2021": "confirmed"
    },
    "title": "【マリオカート8DX】YABE!!大会直前のガチ練!!【ホロライブ/アキロゼ】",
    "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
@@ -14220,11 +14220,14 @@
    "available_at": "2021-01-10T15:02:17.000Z",
    "start_actual": "2021-01-10T15:02:17.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2021"
+   ]
   },
   "Jk7eWZxhTfg": {
    "events": {
-    "oshogatsu-cup-2021": "rejected"
+    "oshogatsu-cup-2021": "confirmed"
    },
    "title": "【マリオカート8DX】ちょっとだけ深夜練習!みんな付き合って!【角巻わため/ホロライブ4期生】",
    "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
@@ -14233,7 +14236,10 @@
    "available_at": "2021-01-10T16:00:45.000Z",
    "start_actual": "2021-01-10T16:00:45.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2021"
+   ]
   },
   "tzKquQfbsxs": {
    "events": {
@@ -14250,7 +14256,7 @@
   },
   "ew4RjR5rbiw": {
    "events": {
-    "oshogatsu-cup-2021": "rejected"
+    "oshogatsu-cup-2021": "confirmed"
    },
    "title": "【マリオカート8DX】直前特訓!!!!!!!【雪花ラミィ/ホロライブ】",
    "channel_id": "UCFKOVgVbGmX65RxO3EtH3iw",
@@ -14259,7 +14265,10 @@
    "available_at": "2021-01-11T00:01:28.000Z",
    "start_actual": "2021-01-11T00:01:28.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2021"
+   ]
   },
   "NN-aijHsHDg": {
    "events": {
@@ -14276,7 +14285,7 @@
   },
   "oTwT1MYXJgg": {
    "events": {
-    "oshogatsu-cup-2021": "rejected"
+    "oshogatsu-cup-2021": "confirmed"
    },
    "title": "【マリカ8DX】本番直前!最後の特訓ぺこ!【ホロライブ/兎田ぺこら】",
    "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
@@ -14285,7 +14294,10 @@
    "available_at": "2021-01-11T06:29:48.000Z",
    "start_actual": "2021-01-11T06:29:48.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2021"
+   ]
   },
   "O1mwGRNd2A8": {
    "events": {
@@ -28984,7 +28996,7 @@
   },
   "chsFwYFb0vk": {
    "events": {
-    "oshogatsu-cup-2022": "rejected"
+    "oshogatsu-cup-2022": "confirmed"
    },
    "title": "【マリカ8DX】深夜の超こそっと練習!!!!!!ぺこ!【ホロライブ/兎田ぺこら】",
    "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
@@ -28993,7 +29005,10 @@
    "available_at": "2022-01-06T15:38:13.000Z",
    "start_actual": "2022-01-06T15:38:13.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2022"
+   ]
   },
   "TjCn4Nn92MI": {
    "events": {
@@ -34644,7 +34659,7 @@
   },
   "Du549RsdqCU": {
    "events": {
-    "holoid-cup-2022": "rejected",
+    "holoid-cup-2022": "confirmed",
     "server-old": "auto"
    },
    "title": "【マイクラ】トワの競馬場作りをお手伝い!【ホロライブ/大神ミオ】",
@@ -34659,6 +34674,9 @@
     "UC1uv2Oq6kNxgATlCiez59hw",
     "UC6eWCld0KwmyHFbAqK3V-Rw",
     "UCvzGlP9oQwU--Y0r9id_jnA"
+   ],
+   "prep": [
+    "holoid-cup-2022"
    ]
   },
   "zMOABiszC2s": {
@@ -42436,7 +42454,7 @@
   },
   "2r1gnZ5HY8s": {
    "events": {
-    "oshogatsu-cup-2023": "rejected"
+    "oshogatsu-cup-2023": "confirmed"
    },
    "title": "【マリオカート8DX】ホロお正月カップ前日特訓!でもね、新ステージ今日が初めてです。YABE【ホロライブ/アキ・ローゼンタール】",
    "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
@@ -42445,7 +42463,10 @@
    "available_at": "2023-01-06T15:12:53.000Z",
    "start_actual": "2023-01-06T15:12:53.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2023"
+   ]
   },
   "f_Sjd0bndGA": {
    "events": {
@@ -42462,7 +42483,7 @@
   },
   "bD_NcFLmbHU": {
    "events": {
-    "oshogatsu-cup-2023": "rejected"
+    "oshogatsu-cup-2023": "confirmed"
    },
    "title": "【マリオカート8DX】大会前に練習だ!!!【角巻わため/ホロライブ4期生】",
    "channel_id": "UCqm3BQLlJfvkTsX_hvm0UmA",
@@ -42471,11 +42492,14 @@
    "available_at": "2023-01-07T02:00:43.000Z",
    "start_actual": "2023-01-07T02:00:43.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2023"
+   ]
   },
   "bzLfwqdjTkw": {
    "events": {
-    "oshogatsu-cup-2023": "rejected"
+    "oshogatsu-cup-2023": "confirmed"
    },
    "title": "【 マリオカート8DX 】本番直前!?追い込み練習すっぞおおおおおお🔥【ホロライブ/さくらみこ】",
    "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
@@ -42484,7 +42508,10 @@
    "available_at": "2023-01-07T03:02:54.000Z",
    "start_actual": "2023-01-07T03:02:54.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2023"
+   ]
   },
   "KDyJmdtclAk": {
    "events": {
@@ -57143,7 +57170,7 @@
   },
   "5pkH7i4js_Q": {
    "events": {
-    "oshogatsu-cup-2024": "rejected"
+    "oshogatsu-cup-2024": "confirmed"
    },
    "title": "【 マリカ8DX 】直前練習でウォーミングアップ!!がんばるぜ~!!【鷹嶺ルイ/ホロライブ】",
    "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
@@ -57152,7 +57179,10 @@
    "available_at": "2024-01-07T04:00:49.000Z",
    "start_actual": "2024-01-07T04:00:49.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2024"
+   ]
   },
   "R7hvILxQxE8": {
    "events": {
@@ -57182,7 +57212,7 @@
   },
   "hbL3EkVG4f4": {
    "events": {
-    "oshogatsu-cup-2024": "rejected"
+    "oshogatsu-cup-2024": "confirmed"
    },
    "title": "【 マリオカート8DX 】最後の悪あがきすっぞ!!!!!予選前練習だにぇ~!!!【ホロライブ/さくらみこ】",
    "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
@@ -57191,11 +57221,14 @@
    "available_at": "2024-01-07T05:32:02.000Z",
    "start_actual": "2024-01-07T05:32:02.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2024"
+   ]
   },
   "R3HCsFkk3ts": {
    "events": {
-    "oshogatsu-cup-2024": "rejected"
+    "oshogatsu-cup-2024": "confirmed"
    },
    "title": "【マリカ8DX】大会直前!最後の練習するぞおおおおおおおお!!!!!ぺこ!【ホロライブ/兎田ぺこら】",
    "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
@@ -57204,7 +57237,10 @@
    "available_at": "2024-01-07T06:00:09.000Z",
    "start_actual": "2024-01-07T06:00:09.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2024"
+   ]
   },
   "o4A1O21hhtY": {
    "events": {
@@ -57663,7 +57699,7 @@
   },
   "y5hhaR8923o": {
    "events": {
-    "oshogatsu-cup-2024": "rejected"
+    "oshogatsu-cup-2024": "confirmed"
    },
    "title": "【 マリオカート8DX 】やっべ、練習しよ。【ホロライブ/赤井はあと】",
    "channel_id": "UC1CfXB_kRs3C-zaeTG3oGyg",
@@ -57672,11 +57708,14 @@
    "available_at": "2024-01-08T00:01:51.000Z",
    "start_actual": "2024-01-08T00:01:51.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2024"
+   ]
   },
   "_uGRWn2UeBI": {
    "events": {
-    "oshogatsu-cup-2024": "rejected"
+    "oshogatsu-cup-2024": "confirmed"
    },
    "title": "【 マリオカート8DX 】最後の悪あがき!直前まで追い込むにぇ~~~~い!【ホロライブ/さくらみこ】",
    "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
@@ -57685,7 +57724,10 @@
    "available_at": "2024-01-08T04:01:41.000Z",
    "start_actual": "2024-01-08T04:01:41.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2024"
+   ]
   },
   "ejoM1ZzinDg": {
    "events": {
@@ -57706,7 +57748,7 @@
   },
   "kwHw44jJ3bs": {
    "events": {
-    "oshogatsu-cup-2024": "rejected"
+    "oshogatsu-cup-2024": "confirmed"
    },
    "title": "【マリカ8DX】本番直前!本当に最後の追い込みするぞ!!!!!!!ぺこ!【ホロライブ/兎田ぺこら】",
    "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
@@ -57715,7 +57757,10 @@
    "available_at": "2024-01-08T05:00:13.000Z",
    "start_actual": "2024-01-08T05:00:13.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "oshogatsu-cup-2024"
+   ]
   },
   "wjQiigg535c": {
    "events": {
@@ -76956,7 +77001,7 @@
   },
   "B58hgwhxllk": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【マリオカート8DX】ピンチな水宮は視聴者参加型で沢山のコースを一旦走る【水宮枢/FLOW GLOW】",
    "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
@@ -76965,11 +77010,14 @@
    "available_at": "2024-12-30T13:00:05.000Z",
    "start_actual": "2024-12-30T13:00:05.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2025"
+   ]
   },
   "0iEKZBMQ3XI": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【Fall Guys】年末だしあそぼうよ【轟はじめ/ReGLOSS】 #hololivedev_is",
    "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
@@ -76978,11 +77026,14 @@
    "available_at": "2024-12-31T06:00:15.000Z",
    "start_actual": "2024-12-31T06:00:15.000Z",
    "topic_id": "fallguys",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2025"
+   ]
   },
   "IhtDCkgFSxA": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【マリオカート8DX】ピンチな水宮朝練をする 参加型は後半すこし【水宮枢/FLOW GLOW】#hololiveDEV_IS",
    "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
@@ -76991,11 +77042,14 @@
    "available_at": "2025-01-02T01:30:05.000Z",
    "start_actual": "2025-01-02T01:30:05.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2025"
+   ]
   },
   "2niZ6tnmVUQ": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【Chained Together  】新年だし上ってくる!!!【 #輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
    "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
@@ -77004,7 +77058,10 @@
    "available_at": "2025-01-02T06:44:53.000Z",
    "start_actual": "2025-01-02T06:44:53.000Z",
    "topic_id": "Chained_Together",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2025"
+   ]
   },
   "uQQXukW2RDo": {
    "events": {
@@ -77021,7 +77078,7 @@
   },
   "0lcgfa53sqc": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【マリオカート8DX】得意コースを増やし固めたい【水宮枢/FLOW GLOW】#hololiveDEV_IS",
    "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
@@ -77030,7 +77087,10 @@
    "available_at": "2025-01-05T14:00:15.000Z",
    "start_actual": "2025-01-05T14:00:15.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2025"
+   ]
   },
   "BYQVnnVOwj4": {
    "events": {
@@ -77174,7 +77234,7 @@
   },
   "XURq5G0CC-I": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【マリオカート8DX】ひたすら練習 参加型は後半〜【水宮枢/FLOW GLOW】#hololiveDEV_IS",
    "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
@@ -77183,7 +77243,10 @@
    "available_at": "2025-01-07T03:00:07.000Z",
    "start_actual": "2025-01-07T03:00:07.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2025"
+   ]
   },
   "2QCf1T5n2eI": {
    "events": {
@@ -77719,7 +77782,7 @@
   },
   "6FR1FGasIA0": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【Fall Guys】メン限で開拓者参加型フォールガイズ!【ホロライブ / AZKi】",
    "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
@@ -77728,7 +77791,10 @@
    "available_at": "2025-01-09T13:03:59.000Z",
    "start_actual": "2025-01-09T13:03:59.000Z",
    "topic_id": "membersonly",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2025"
+   ]
   },
   "Wkzsgb-nSP0": {
    "events": {
@@ -77820,7 +77886,7 @@
   },
   "EENXSg4j-NY": {
    "events": {
-    "shinshun-2025": "rejected"
+    "shinshun-2025": "confirmed"
    },
    "title": "【マリオカート8DX】アキロゼ先輩と練習するよー!【水宮枢/FLOW GLOW】#hololiveDEV_IS",
    "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
@@ -77832,6 +77898,9 @@
    "mentions": [
     "UCFTLzh12_nrtzqBPsTCqenA",
     "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ],
+   "prep": [
+    "shinshun-2025"
    ]
   },
   "gHLbsdnSxjQ": {
@@ -102492,7 +102561,7 @@
   },
   "ywaTzpY0YC0": {
    "events": {
-    "shinshun-2026": "rejected"
+    "shinshun-2026": "confirmed"
    },
    "title": "【マリオカートワールド】コースを覚えるところから・・よちよちです【ホロライブ/大神ミオ】",
    "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
@@ -102501,7 +102570,10 @@
    "available_at": "2026-01-16T14:00:33.000Z",
    "start_actual": "2026-01-16T14:00:33.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2026"
+   ]
   },
   "wuRUEoAX5rk": {
    "events": {
@@ -102561,7 +102633,7 @@
   },
   "oDVRkjszTto": {
    "events": {
-    "shinshun-2026": "rejected"
+    "shinshun-2026": "confirmed"
    },
    "title": "【マリオカートワールド 】1位×5耐久🔥24時までに1位獲れなかったら罰ゲーム!?【博衣こより/ホロライブ】",
    "channel_id": "UC6eWCld0KwmyHFbAqK3V-Rw",
@@ -102570,7 +102642,10 @@
    "available_at": "2026-01-19T10:00:09.000Z",
    "start_actual": "2026-01-19T10:00:09.000Z",
    "topic_id": "Mario_Kart",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2026"
+   ]
   },
   "XKinG1fDCpE": {
    "events": {
@@ -102607,7 +102682,7 @@
   },
   "lVV9VRQX40Q": {
    "events": {
-    "shinshun-2026": "rejected"
+    "shinshun-2026": "confirmed"
    },
    "title": "【Golf It!】ちょっと練習しておきますか!初プレイ~⛳【ホロライブ/大神ミオ】",
    "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
@@ -102616,7 +102691,10 @@
    "available_at": "2026-01-20T14:00:29.000Z",
    "start_actual": "2026-01-20T14:00:29.000Z",
    "topic_id": "Golf_It!",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "shinshun-2026"
+   ]
   },
   "h0gugG417nQ": {
    "events": {
@@ -104282,7 +104360,7 @@
   },
   "ElDmvy04IyQ": {
    "events": {
-    "mariotennis-2026": "rejected"
+    "mariotennis-2026": "confirmed"
    },
    "title": "【Mario Tennis FEVER】LAST MINUTE TRAINING☆彡ラスト練習!【Practice Stream】",
    "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
@@ -104291,7 +104369,10 @@
    "available_at": "2026-03-15T04:00:56.000Z",
    "start_actual": "2026-03-15T04:00:56.000Z",
    "topic_id": "Mario_Sports",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "mariotennis-2026"
+   ]
   },
   "V-Lx9EZw8ak": {
    "events": {
@@ -104321,7 +104402,7 @@
   },
   "jS7LJlOrCPc": {
    "events": {
-    "mariotennis-2026": "rejected"
+    "mariotennis-2026": "confirmed"
    },
    "title": "【マリオテニス フィーバー】大会直前!!アカデミー卒業が負けるわけがない【白銀ノエル/ホロライブ】",
    "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
@@ -104330,11 +104411,14 @@
    "available_at": "2026-03-15T08:00:33.000Z",
    "start_actual": "2026-03-15T08:00:33.000Z",
    "topic_id": "Mario_Sports",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "mariotennis-2026"
+   ]
   },
   "Sm2zmkSytaY": {
    "events": {
-    "mariotennis-2026": "rejected"
+    "mariotennis-2026": "confirmed"
    },
    "title": "【マリオテニスフィーバー】大会直前!最後の練習🔥【#綺々羅々ヴィヴィ #hololiveDEV_IS #FLOWGLOW】",
    "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
@@ -104343,11 +104427,14 @@
    "available_at": "2026-03-15T08:08:23.000Z",
    "start_actual": "2026-03-15T08:08:23.000Z",
    "topic_id": "Mario_Sports",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "mariotennis-2026"
+   ]
   },
   "_fcFqCQt0Rc": {
    "events": {
-    "mariotennis-2026": "rejected"
+    "mariotennis-2026": "confirmed"
    },
    "title": "【マリオテニスフィーバー】直前練習~~~!がんばれ!!!!【#輪堂千速 / #hololivedev_is  #FLOWGLOW 】",
    "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
@@ -104356,11 +104443,14 @@
    "available_at": "2026-03-15T08:30:28.000Z",
    "start_actual": "2026-03-15T08:30:28.000Z",
    "topic_id": "Mario_Sports",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "mariotennis-2026"
+   ]
   },
   "h8PM8lpf40c": {
    "events": {
-    "mariotennis-2026": "rejected"
+    "mariotennis-2026": "confirmed"
    },
    "title": "【マリオテニスフィーバー】最後の練習枠 人と戦えるようになる【水宮枢/ホロライブDEV_IS】",
    "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
@@ -104369,7 +104459,10 @@
    "available_at": "2026-03-15T09:03:36.000Z",
    "start_actual": "2026-03-15T09:03:36.000Z",
    "topic_id": "Mario_Sports",
-   "mentions": []
+   "mentions": [],
+   "prep": [
+    "mariotennis-2026"
+   ]
   },
   "Fr82undw1tU": {
    "events": {

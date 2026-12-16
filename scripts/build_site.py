@@ -141,7 +141,8 @@ def load(data_dir: Path):
         when = datetime.fromisoformat(
             (r.get("start_actual") or r["available_at"]).replace("Z", "+00:00")).astimezone(JST)
         pub.append({"id": vid, "title": r.get("title") or "", "talent": t, "when": when,
-                    "day": when.date(), "events": ids, "minutes": round((r.get("duration") or 0) / 60), "actual": int(bool(r.get("start_actual"))), "topic": (r.get("topic_id") or "").lower()})
+                    "day": when.date(), "events": ids, "minutes": round((r.get("duration") or 0) / 60), "actual": int(bool(r.get("start_actual"))), "topic": (r.get("topic_id") or "").lower(),
+                    "prep": set(r.get("prep", []))})
     pub.sort(key=lambda v: v["when"], reverse=True)
 
     # サーバー企画などに載る配信は、常設ホロ鯖には重ねて載せない
@@ -170,7 +171,8 @@ def latest(vs):
 
 
 def is_prep(v, e) -> bool:
-    return bool(e["d_start"]) and v["day"] < e["d_start"]
+    """準備の配信か。開始日より前の配信か、確認のときに「準備として載せる」を選んだ配信。"""
+    return (bool(e["d_start"]) and v["day"] < e["d_start"]) or e["id"] in v["prep"]
 
 
 def talent_sort(t):
