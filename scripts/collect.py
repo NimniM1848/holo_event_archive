@@ -11,6 +11,7 @@
     python3 scripts/collect.py fill-times               # 実開始時刻が未確認の動画をまとめて確認（同時間帯ビュー用）
     python3 scripts/collect.py stats                    # 企画ごとの件数
     python3 scripts/collect.py pending EVENT_ID         # 確認待ちの一覧
+    python3 scripts/collect.py add prep|confirmed EVENT_ID URL [URL ...]   # 見つかっていない配信を、リンク（または動画ID）で直接追加する
     python3 scripts/collect.py set STATUS EVENT_ID VIDEO_ID [VIDEO_ID ...]   # STATUS に prep を指定すると「準備として載せる」
 
 判定（STATUS）は「動画 × 企画」ごとに持つ:
@@ -642,6 +643,63 @@ def cmd_pending(eid: str):
             print(f"{vid}  {(v['available_at'] or '')[:10]}  {v['channel_name']}  {v['title']}")
 
 
+YT_ID = re.compile(r"(?:v=|youtu\.be/|/live/|/shorts/|/embed/)([A-Za-z0-9_-]{11})|^([A-Za-z0-9_-]{11})$")
+
+
+def cmd_add(status: str, eid: str, urls: list):
+    """リンク（または動画ID）の配信を、企画に直接追加する。収集で拾えなかった配信用。
+    prep は準備として、confirmed は通常の配信として載せる。"""
+    if status not in ("prep", "confirmed"):
+        sys.exit("STATUS は prep か confirmed を指定してください。")
+    _, events = load_events()
+    get_event(events, eid)
+    ids = []
+    for u in urls:
+        m = YT_ID.search(u.strip())
+        if not m:
+            print(f"動画IDを読み取れません: {u}")
+            continue
+        ids.append(m.group(1) or m.group(2))
+    if not ids:
+        sys.exit("追加する配信がありません。")
+    chmap = load_chmap()
+    videos = load_videos()
+    key = api_key()
+    found = {}
+    for k in range(0, len(ids), PAGE):
+        for r in http("/videos", {"id": ",".join(ids[k:k + PAGE]), "include": "description,mentions,live_info",
+                                    "limit": PAGE}, key):
+            found[r["id"]] = r
+    added = []
+    for i in dict.fromkeys(ids):
+        v = found.get(i)
+        if not v:
+            print(f"Holodex に見つかりません: {i}")
+            continue
+        reason = skip_reason(v, chmap)
+        if reason:
+            print(f"載せない配信です（{reason}）: {i} {(v.get('channel') or {}).get('name')} | {v.get('title')}")
+            continue
+        update_record(videos, v)
+        cmd_mark(videos, eid, i, status)
+        added.append(i)
+        print(f"追加: {i} {v['available_at'][:16]} {(v.get('channel') or {}).get('english_name')} | {v.get('title')}")
+    save_videos(videos)
+    print(f"{len(added)} 本を{'準備として' if status == 'prep' else ''}追加しました。")
+
+
+def cmd_mark(videos: dict, eid: str, vid: str, status: str):
+    """videos の1本に、企画の判定（prep は confirmed＋準備の印）を付ける。"""
+    videos[vid]["events"][eid] = "confirmed" if status == "prep" else status
+    marks = [x for x in videos[vid].get("prep", []) if x != eid]
+    if status == "prep":
+        marks.append(eid)
+    if marks:
+        videos[vid]["prep"] = marks
+    else:
+        videos[vid].pop("prep", None)
+
+
 def cmd_set(status: str, eid: str, ids: list):
     """status が prep のときは、準備として載せる（confirmed にして、その企画の準備の印を付ける）。"""
     if status not in STATUSES + ("prep",):
@@ -654,15 +712,8 @@ def cmd_set(status: str, eid: str, ids: list):
         if i not in videos or (status not in ("confirmed", "prep") and eid not in videos[i]["events"]):
             print(f"見つからない: {i}")
             continue
-        videos[i]["events"][eid] = "confirmed" if status == "prep" else status
         # 準備の印は、動画ごとに「どの企画の準備か」を持つ。prep 以外に変えたら外す
-        marks = [x for x in videos[i].get("prep", []) if x != eid]
-        if status == "prep":
-            marks.append(eid)
-        if marks:
-            videos[i]["prep"] = marks
-        else:
-            videos[i].pop("prep", None)
+        cmd_mark(videos, eid, i, status)
     save_videos(videos)
 
 
@@ -679,6 +730,8 @@ def main(args: list):
         if len(args) == 2 and not (args[1].isdigit() and int(args[1]) > 0):
             sys.exit("日数は1以上の整数で指定してください。")
         cmd_update(int(args[1]) if len(args) == 2 else RECENT_DAYS)
+    elif len(args) >= 3 and args[0] == "add":
+        cmd_add(args[1], args[2], args[3:])
     elif args == ["fill-times"]:
         cmd_fill_times()
     elif args == ["fetch-mc"]:

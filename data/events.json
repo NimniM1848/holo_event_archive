@@ -1998,7 +1998,7 @@
    "game": "mariokart",
    "start": "2026-12-18",
    "end": "2026-12-18",
-   "prep_start": "2026-12-01",
+   "prep_start": "2026-11-18",
    "closed": false,
    "hashtags": [
     "#ホロ年末CUP2026"
@@ -2013,7 +2013,7 @@
    "sources": [
     "https://holoch.blog.jp/archives/31916675.html"
    ],
-   "note": "prep_start は仮(最初のタグ付き練習配信が12/3のため12/1にした)"
+   "note": "prep_start はユーザーの指定(2026-11-18)。以前は11/29"
   }
  ]
 }
