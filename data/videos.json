@@ -116568,14 +116568,14 @@
    "start_actual": "2026-12-05T11:01:17.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "UC1uv2Oq6kNxgATlCiez59hw",
     "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCp-5t9SrOQwXMU7iIjQfARg",
     "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCKMWFR6lAstLa7Vbf5dH7ig"
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC7fk0CB07ly8oSl0aqKkqFg"
    ]
   },
   "pHC0ukQjoyw": {
@@ -117079,13 +117079,13 @@
    "start_actual": "2026-12-10T11:02:21.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UC5CwaMl1eIgY8h02uZw7u8A",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC1iA6_NT4mtAcIII6ygrvCw"
+    "UCdn5BQ06XqgXoAxIhbqw5Rg"
    ]
   },
   "9NqIVPs_fng": {
@@ -117170,10 +117170,10 @@
    "start_actual": "2026-12-13T12:31:53.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
     "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCvzGlP9oQwU--Y0r9id_jnA"
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UC5CwaMl1eIgY8h02uZw7u8A"
    ]
   },
   "Z1usBhAsBBE": {
@@ -117207,12 +117207,12 @@
    "topic_id": "Mario_Kart",
    "mentions": [
     "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UC9LSiN9hXI55svYEBrrK-tw",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCs9_O1tRPMQTHQ-N_L6FU2g",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCs9_O1tRPMQTHQ-N_L6FU2g",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC9LSiN9hXI55svYEBrrK-tw",
     "UCdn5BQ06XqgXoAxIhbqw5Rg"
    ]
   },
@@ -117228,14 +117228,14 @@
    "start_actual": "2026-12-14T11:02:19.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCs9_O1tRPMQTHQ-N_L6FU2g",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCp-5t9SrOQwXMU7iIjQfARg"
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCs9_O1tRPMQTHQ-N_L6FU2g",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC-hM6YJuNYVAmUWxeIr9FeA"
    ],
    "prep": [
     "nenmatsu-cup-2026"
@@ -117248,7 +117248,7 @@
    "title": "【 #ホロ年末CUP2026 】Derust Of the Century",
    "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
    "channel_name": "Ninomae Ina'nis",
-   "duration": 9315,
+   "duration": 9314,
    "available_at": "2026-12-15T00:30:32.000Z",
    "start_actual": "2026-12-15T00:30:32.000Z",
    "topic_id": "Mario_Kart",
@@ -117261,7 +117261,7 @@
    "title": "【Mario Kart 8 Deluxe】Polishing my Rust 練習!!! #ホロ年末CUP2026",
    "channel_id": "UC8rcEBzJSleTkf_-agPM20g",
    "channel_name": "IRyS",
-   "duration": 10650,
+   "duration": 10660,
    "available_at": "2026-12-15T03:34:19.000Z",
    "start_actual": "2026-12-15T03:34:19.000Z",
    "topic_id": "Mario_Kart",
@@ -117281,10 +117281,10 @@
    "start_actual": "2026-12-15T09:59:50.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UC5CwaMl1eIgY8h02uZw7u8A",
-    "UC1iA6_NT4mtAcIII6ygrvCw"
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
    ]
   },
   "HACLEX6VvAA": {
@@ -117294,7 +117294,7 @@
    "title": "【 #ホロ年末CUP2026 】まだ走ってないコースがある!!【轟はじめ】",
    "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
    "channel_name": "Todoroki Hajime",
-   "duration": 10468,
+   "duration": 10466,
    "available_at": "2026-12-15T13:00:24.000Z",
    "start_actual": "2026-12-15T13:00:24.000Z",
    "topic_id": "Mario_Kart",
@@ -117325,16 +117325,16 @@
    "start_actual": "2026-12-16T09:57:53.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-    "UC1uv2Oq6kNxgATlCiez59hw",
     "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
     "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UC7fk0CB07ly8oSl0aqKkqFg"
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg"
    ]
   },
   "IXYRw9AROrw": {
@@ -117360,19 +117360,19 @@
    "duration": 7156,
    "available_at": "2026-12-16T11:00:01.000Z",
    "start_actual": "2026-12-16T11:00:01.000Z",
-   "topic_id": null,
+   "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC7fk0CB07ly8oSl0aqKkqFg",
     "UCvzGlP9oQwU--Y0r9id_jnA",
     "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UC1uv2Oq6kNxgATlCiez59hw",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UCy9mgxB8pn2C4aNK_MPthDQ"
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
    ]
   },
   "qimjXoCd3Hs": {
@@ -117387,17 +117387,17 @@
    "start_actual": "2026-12-16T11:43:05.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
     "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UC1iA6_NT4mtAcIII6ygrvCw"
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
    ]
   },
   "INEwkXtZDo0": {
@@ -117412,16 +117412,16 @@
    "start_actual": "2026-12-16T11:59:23.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC1uv2Oq6kNxgATlCiez59hw",
     "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
     "UCvaTdHTWBGv3MKj3KVqJVCw"
    ]
   },
@@ -117437,17 +117437,17 @@
    "start_actual": "2026-12-16T12:01:50.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1uv2Oq6kNxgATlCiez59hw",
-    "UC1DCedRgGHBdm81E1llLhOQ",
     "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC1uv2Oq6kNxgATlCiez59hw",
     "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg"
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC1DCedRgGHBdm81E1llLhOQ"
    ]
   },
   "VoUlb8i3Uf4": {
@@ -117462,17 +117462,17 @@
    "start_actual": "2026-12-16T12:01:58.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UC1iA6_NT4mtAcIII6ygrvCw",
     "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UC1uv2Oq6kNxgATlCiez59hw",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg"
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ"
    ]
   },
   "Y0r-3f0WE6M": {
@@ -117511,17 +117511,17 @@
    "start_actual": "2026-12-16T12:07:43.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UC1DCedRgGHBdm81E1llLhOQ",
     "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UC1iA6_NT4mtAcIII6ygrvCw"
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UC-hM6YJuNYVAmUWxeIr9FeA"
    ]
   },
   "hHRWtS5UqXg": {
@@ -117536,17 +117536,226 @@
    "start_actual": "2026-12-16T12:09:51.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
     "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC1iA6_NT4mtAcIII6ygrvCw"
+   ]
+  },
+  "o7mnbghALdo": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 Mario Kart 8 Deluxe】Learning to drive (again) #ホロ年末CUP2026",
+   "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
+   "channel_name": "Koseki Bijou",
+   "duration": 11051,
+   "available_at": "2026-12-17T00:04:28.000Z",
+   "start_actual": "2026-12-17T00:04:28.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "oEXiPj9JgWQ": {
+   "events": {
+    "nenmatsu-cup-2026": "pending"
+   },
+   "title": "【MARIO KART 8 DELUXE】mario kart asmr #calliolive",
+   "channel_id": "UCL_qhgtOy0dy1Agp8vkySQg",
+   "channel_name": "Mori Calliope",
+   "duration": 11907,
+   "available_at": "2026-12-17T06:00:05.000Z",
+   "start_actual": "2026-12-17T06:00:05.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "1RjMc8jvE6s": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】久々に爆走するだわよ~!練習!!!参加型!【 桃鈴ねね / hololive 】",
+   "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+   "channel_name": "Momosuzu Nene",
+   "duration": 6580,
+   "available_at": "2026-12-17T09:05:28.000Z",
+   "start_actual": "2026-12-17T09:05:28.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCFKOVgVbGmX65RxO3EtH3iw",
+    "UC-hM6YJuNYVAmUWxeIr9FeA"
+   ]
+  },
+  "ma3fPIQ_UTY": {
+   "events": {
+    "nenmatsu-cup-2026": "pending"
+   },
+   "title": "【マリカ8DX】大会前最後の練習会‼🚙💨【星街すいせい / #ほしまちすたじお】",
+   "channel_id": "UC5CwaMl1eIgY8h02uZw7u8A",
+   "channel_name": "Hoshimachi Suisei",
+   "duration": 16683,
+   "available_at": "2026-12-17T11:00:01.000Z",
+   "start_actual": "2026-12-17T11:00:01.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg"
+   ]
+  },
+  "RUkpOwAKgRI": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "大会前日!ホロメンの皆さん一緒に練習しませんか!?ぺこ!【ホロライブ/兎田ぺこら】#ホロ年末CUP2026",
+   "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+   "channel_name": "Usada Pekora",
+   "duration": 18318,
+   "available_at": "2026-12-17T11:01:31.000Z",
+   "start_actual": "2026-12-17T11:01:31.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
+   ]
+  },
+  "Dv5fgdBYCMU": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【#ホロ年末CUP2026】大会前最後の合同練習会!!【百鬼あやめ/ホロライブ】",
+   "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+   "channel_name": "Nakiri Ayame",
+   "duration": 11704,
+   "available_at": "2026-12-17T12:00:51.000Z",
+   "start_actual": "2026-12-17T12:00:51.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
+   ]
+  },
+  "HBkZ4ilB-Ss": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【マリオカート8DX】ヨッシーバイクを練習する FINAL  #ホロ年末CUP2026【ホロライブ/白上フブキ】",
+   "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "channel_name": "Shirakami Fubuki",
+   "duration": 14660,
+   "available_at": "2026-12-17T12:02:48.000Z",
+   "start_actual": "2026-12-17T12:02:48.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
     "UC1DCedRgGHBdm81E1llLhOQ",
     "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCy9mgxB8pn2C4aNK_MPthDQ"
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
+   ]
+  },
+  "zWK9I5GsmHA": {
+   "events": {
+    "nenmatsu-cup-2026": "pending"
+   },
+   "title": "【 マリカ8DX 】一夜漬けマリカ大会全コース走るにぇえええええええ‼🔥【ホロライブ/さくらみこ】",
+   "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+   "channel_name": "Sakura Miko",
+   "duration": 16330,
+   "available_at": "2026-12-17T12:03:25.000Z",
+   "start_actual": "2026-12-17T12:03:25.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
+   ]
+  },
+  "OknpJb8-gVc": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【#ホロ年末CUP2026 】マリオカート8 全マップをはしる!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊!】 #ホロライブ #アソビまわり隊  #つづり配達中",
+   "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
+   "channel_name": "Suzuna Tsuzuri",
+   "duration": 14166,
+   "available_at": "2026-12-17T12:12:50.000Z",
+   "start_actual": "2026-12-17T12:12:50.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC7fk0CB07ly8oSl0aqKkqFg"
+   ]
+  },
+  "vD1ipZXT604": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】最終練習!!きあい【水宮枢/ホロライブ】",
+   "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+   "channel_name": "Mizumiya Su",
+   "duration": 16052,
+   "available_at": "2026-12-17T12:31:45.000Z",
+   "start_actual": "2026-12-17T12:31:45.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
    ]
   }
  }
