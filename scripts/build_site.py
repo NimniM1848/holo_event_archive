@@ -175,6 +175,49 @@ def is_prep(v, e) -> bool:
     return (bool(e["d_start"]) and v["day"] < e["d_start"]) or e["id"] in v["prep"]
 
 
+def hours_text(minutes) -> str:
+    """分を「時間」の数字にする。100時間以上は整数、それ未満は小数1桁。"""
+    h = minutes / 60
+    return f"{h:,.0f}" if h >= 100 else f"{h:.1f}"
+
+
+TOTAL_NOTE = ("合計時間は、配信の長さを足したものです。同じタレントの配信が重なった時間も、それぞれ数えています。"
+              "確認待ちの配信は含みません。")
+
+
+def talent_totals(vs, root, e=None, link=True) -> str:
+    """タレントごとの、配信の本数と合計時間の表（合計時間の長い順）。e があれば「うち準備」も出す。"""
+    by = {}
+    for v in vs:
+        r = by.setdefault(v["talent"]["id"], {"t": v["talent"], "n": 0, "m": 0, "p": 0})
+        r["n"] += 1
+        r["m"] += v["minutes"]
+        r["p"] += v["minutes"] if e is not None and is_prep(v, e) else 0
+    if not by:
+        return ""
+    rows = sorted(by.values(), key=lambda r: (-r["m"], talent_sort(r["t"])))
+    top = max(r["m"] for r in rows) or 1
+    show_prep = e is not None and any(r["p"] for r in rows)
+    body = ""
+    for r in rows:
+        t = r["t"]
+        name = f'<a href="{root}talents/{esc(t["id"])}/index.html">{esc(t["name"])}</a>' if link else esc(t["name"])
+        body += (f'<tr><td>{name} <span class="mu">{esc(GROUP_LABEL[t["group"]])}</span></td>'
+                 f'<td class="num">{r["n"]}</td><td class="num">{hours_text(r["m"])}</td>'
+                 + (f'<td class="num">{hours_text(r["p"]) if r["p"] else "–"}</td>' if show_prep else "")
+                 + f'<td class="bc"><i class="tbar" style="width:{r["m"] / top * 100:.1f}%" aria-hidden="true"></i></td></tr>')
+    total_m = sum(r["m"] for r in rows)
+    foot = (f'<tr><td>合計（{len(rows)}人）</td><td class="num">{sum(r["n"] for r in rows)}</td>'
+            f'<td class="num">{hours_text(total_m)}</td>'
+            + (f'<td class="num">{hours_text(sum(r["p"] for r in rows))}</td>' if show_prep else "")
+            + "<td></td></tr>")
+    return ('<div class="wide-sm"><table class="tot"><thead><tr><th>タレント</th><th class="num">本数</th>'
+            '<th class="num">合計時間<br><span class="mu">（時間）</span></th>'
+            + ('<th class="num">うち準備<br><span class="mu">（時間）</span></th>' if show_prep else "")
+            + f'<th class="bc"></th></tr></thead><tbody>{body}</tbody><tfoot>{foot}</tfoot></table></div>'
+            f'<p class="note">{TOTAL_NOTE}</p>')
+
+
 def talent_sort(t):
     return (GROUP_ORDER[t["group"]], t["name"].lower())
 
@@ -260,7 +303,8 @@ def video_item(v, root, events=None, show_talent=True, prep=False):
 def event_card(e, games, root=""):
     n = len(e["vids"])
     people = len({v["talent"]["id"] for v in e["vids"]})
-    stat = f'<div class="c">{n}本 ・ {people}人</div>' if n else '<div class="z">配信が見つかっていません</div>'
+    stat = (f'<div class="c">{n}本 ・ {people}人 ・ {hours_text(sum(v["minutes"] for v in e["vids"]))}時間</div>'
+            if n else '<div class="z">配信が見つかっていません</div>')
     thumb = ""
     if n:
         # vids は新しい順。話題が企画のゲームになっている配信を優先する
@@ -390,7 +434,10 @@ def build_event(site, games, e):
     if links:
         facts.append(("参考にした情報", links))
     facts.append(("期間の確認", check_note(e)))
-    facts.append(("配信", f'{len(e["vids"])}本 ・ {len(people)}人'))
+    total_m = sum(v["minutes"] for v in e["vids"])
+    prep_m = sum(v["minutes"] for v in e["vids"] if is_prep(v, e))
+    facts.append(("配信", f'{len(e["vids"])}本 ・ {len(people)}人 ・ 合計{hours_text(total_m)}時間'
+                          + (f'（うち準備 {hours_text(prep_m)}時間）' if prep_m else "")))
     head = (f'<h1>{esc(e["ja"])}</h1><dl class="facts">'
             + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts) + "</dl>")
     crumbs = [HOMES[e["frame"]]]
@@ -402,14 +449,7 @@ def build_event(site, games, e):
         empty = "開催前です。" if e["d_start"] > today else "配信が見つかっていません。"
         site.page(rel, e["ja"], desc, head + f'<p class="mu">{empty}</p>', crumbs)
         return
-    plist = ""
-    for gid, label, _ in GROUPS:
-        ts = [t for t in people if t["group"] == gid]
-        if ts:
-            plist += (f'<div class="gl"><span class="k">{esc(label)}</span><ul class="people">'
-                      + "".join(f'<li><a href="../../talents/{esc(t["id"])}/index.html">{esc(t["name"])}</a> '
-                                f'<span class="mu">{len(t["by_event"][eid])}</span></li>' for t in ts)
-                      + "</ul></div>")
+    plist = talent_totals(e["vids"], "../../", e)
     days = sorted({v["day"] for v in e["vids"]})
     dopts = '<option value="all">すべての日</option>' + "".join(
         f'<option value="{d.isoformat()}">{d.month}/{d.day}({WD[d.weekday()]})'
@@ -419,7 +459,7 @@ def build_event(site, games, e):
     body = (head
             + buttons(("day/index.html", "同時間帯ビュー", "誰が同じ時間に配信していたかを、時刻の図で見る"),
                       ("timeline/index.html", "企画タイムライン", "タレントごと・日ごとのサムネイルで見る"))
-            + '<h2>配信したタレント</h2><p class="note">数字は配信の本数です。公式の参加者一覧ではなく、集めた配信から作っています。</p>'
+            + '<h2>タレント別の配信時間</h2><p class="note">合計時間の長い順です。公式の参加者一覧ではなく、集めた配信から作っています。</p>'
             + plist
             + '<h2>配信一覧</h2><div class="bar"><label class="note" for="f-talent">タレント</label>'
             + f'<select id="f-talent">{topts}</select><label class="note" for="f-day">日付</label>'
@@ -515,7 +555,7 @@ def build_permanent(site, games, events, e):
     until = e["d_end"] or today
     head = (f'<h1>{esc(name)}</h1><dl class="facts"><dt>ゲーム</dt><dd>{esc(games[e["game"]]["ja"])}</dd>'
             f'<dt>期間</dt><dd>{esc(period(e))}</dd>'
-            f'<dt>配信</dt><dd>{len(vs)}本 ・ {len({v["talent"]["id"] for v in vs})}人</dd></dl>'
+            f'<dt>配信</dt><dd>{len(vs)}本 ・ {len({v["talent"]["id"] for v in vs})}人 ・ 合計{hours_text(sum(v["minutes"] for v in vs))}時間</dd></dl>'
             f'<p class="note">{PERMANENT_NOTE}</p>')
     years = sorted({v["day"].year for v in vs}, reverse=True)
     months = sorted({month_key(v["day"]) for v in vs})
@@ -523,14 +563,16 @@ def build_permanent(site, games, events, e):
     for y in years:
         yv = [v for v in vs if v["day"].year == y]
         cards += (f'<a class="card" href="{y}/index.html"><div class="n">{y}年</div>'
-                  f'<div class="c">{len(yv)}本 ・ {len({v["talent"]["id"] for v in yv})}人</div></a>')
+                  f'<div class="c">{len(yv)}本 ・ {len({v["talent"]["id"] for v in yv})}人</div>'
+                  f'<div class="c">{hours_text(sum(v["minutes"] for v in yv))}時間</div></a>')
     tl_links = ""
     for y in years:
         ms = [m for m in months if m.startswith(str(y))]
         tl_links += (f'<div class="gl"><span class="k">{y}年</span><ul class="people">'
                      + "".join(f'<li><a href="timeline/{m}/index.html">{int(m[5:])}月</a></li>' for m in ms)
                      + "</ul></div>")
-    body = head + (f'<h2>年ごとの配信一覧</h2><div class="cards">{cards}</div>'
+    body = head + (f'<h2>年ごとの配信一覧と合計時間</h2><div class="cards">{cards}</div>'
+                   f'<h2>タレント別の配信時間（{esc(period(e))}の全期間）</h2>{talent_totals(vs, "../../")}'
                    f'<h2>日ごとのタイムライン</h2>{tl_links}' if vs else '<p class="mu">配信が見つかっていません。</p>')
     body += related_events(e, events, "../../", lambda x: e["d_start"] <= x["d_start"] <= until)
     desc = f'{name}（{period(e)}）のホロライブのマイクラ配信{len(vs)}本を、年別・日別にまとめた非公式ファンサイトのページ。'
@@ -548,6 +590,7 @@ def build_permanent(site, games, events, e):
                 + related_events(e, events, "../../../", lambda x: x["d_start"].year == y and e["d_start"] <= x["d_start"] <= until)
                 + buttons(("day/index.html", "同時間帯ビュー", "誰が同じ時間に配信していたかを、時刻の図で見る"),
                           (f"../timeline/{ms[-1]}/index.html", "タイムライン", "月ごとに、日ごとのサムネイルで見る"))
+                + f'<h2>タレント別の配信時間（{y}年）</h2>' + talent_totals(yv, "../../../")
                 + stream_list(site, f"events/{eid}/{y}", e, yv, "月", opts))
         site.page(f"events/{eid}/{y}/day/index.html", f"{name} 同時間帯ビュー {y}年",
                   f'{name}の{y}年の配信を日ごとに、タレント×時刻の図で表示。',
@@ -640,17 +683,18 @@ def timeline_table(vs, cols, root, prep_before=None, day_page=None):
 
 
 def build_talent(site, games, events, t):
-    secs, total, count = "", 0, 0
+    secs, total, count, total_m = "", 0, 0, 0
     for e in [x for x in events if x.get("frame") != "permanent"]:
         vs = t["by_event"].get(e["id"])
         if not vs:
             continue
         count += 1
         total += len(vs)
+        total_m += sum(v["minutes"] for v in vs)
         items = "".join(video_item(v, "../../", show_talent=False, prep=is_prep(v, e))
                         for v in sorted(vs, key=lambda v: v["when"]))
         secs += (f'<h2 id="{esc(e["id"])}"><a href="../../events/{esc(e["id"])}/index.html">{esc(e["ja"])}</a> '
-                 f'<span class="mu">（{esc(games[e["game"]]["ja"])} ・ {len(vs)}本）</span></h2>'
+                 f'<span class="mu">（{esc(games[e["game"]]["ja"])} ・ {len(vs)}本 ・ {hours_text(sum(v["minutes"] for v in vs))}時間）</span></h2>'
                  f'<ul class="list">{items}</ul>')
     servers = ""
     for e in sorted((x for x in events if x.get("frame") == "permanent"), key=lambda x: x["d_start"]):
@@ -658,16 +702,18 @@ def build_talent(site, games, events, t):
         if not vs:
             continue
         total += len(vs)
+        total_m += sum(v["minutes"] for v in vs)
         links = ""
         for y in sorted({v["day"].year for v in vs}):
-            n = sum(v["day"].year == y for v in vs)
+            yv = [v for v in vs if v["day"].year == y]
             links += (f'<li><a href="../../events/{esc(e["id"])}/{y}/index.html#t={esc(t["id"])}">{y}年</a> '
-                      f'<span class="mu">{n}本</span></li>')
+                      f'<span class="mu">{len(yv)}本 ・ {hours_text(sum(v["minutes"] for v in yv))}時間</span></li>')
         servers += (f'<div class="gl"><span class="k">{esc(e["ja"])}</span><ul class="people">{links}</ul></div>')
     if servers:
         secs += f'<h2 id="permanent">{esc(FRAMES["permanent"])}</h2>{servers}'
     label = "・".join(GROUP_LABEL[g] for g in t["groups"])
-    body = f'<h1>{esc(t["name"])}</h1><p class="sub">{esc(label)} ・ {count}企画 ・ {total}本</p>{secs}'
+    body = (f'<h1>{esc(t["name"])}</h1><p class="sub">{esc(label)} ・ {count}企画 ・ {total}本 ・ 合計{hours_text(total_m)}時間</p>'
+            f'<p class="note">{TOTAL_NOTE}</p>{secs}')
     site.page(f"talents/{t['id']}/index.html", t["name"],
               f'{t["name"]}が参加したホロライブの箱企画{count}件の配信{total}本をまとめた非公式ファンサイトのページ。',
               body, [("参加表", "matrix/index.html")],
@@ -684,25 +730,40 @@ def build_matrix(site, events, talents, frame):
                    key=lambda t: (GROUP_ORDER[t["group"]], -sum(e["id"] in t["by_event"] for e in cols), t["name"].lower()))
     head = "".join(f'<th title="{esc(e["ja"])}（{esc(period(e))}）">'
                    f'<a href="{root}events/{esc(e["id"])}/index.html">{esc(e["ja"])}</a></th>' for e in cols)
+
+    def num(n, m):
+        """本数と時間を両方持たせ、表示は切り替える。"""
+        return f'<span class="nc">{n}</span><span class="nh">{hours_text(m)}</span>'
+
     rows = ""
-    for t in order:
-        cells = ""
+    for k, t in enumerate(order):
+        cells, tn, tm = "", 0, 0
         for e in cols:
-            n = len(t["by_event"].get(e["id"], []))
-            cells += (f'<td class="on"><a href="{root}talents/{esc(t["id"])}/index.html#{esc(e["id"])}">{n}</a></td>'
+            vs = t["by_event"].get(e["id"], [])
+            n, m = len(vs), sum(v["minutes"] for v in vs)
+            tn, tm = tn + n, tm + m
+            cells += (f'<td class="on"><a href="{root}talents/{esc(t["id"])}/index.html#{esc(e["id"])}">{num(n, m)}</a></td>'
                       if n else "<td></td>")
-        rows += (f'<tr data-group="{" ".join(t["groups"])}"><td class="r">'
-                 f'<a href="{root}talents/{esc(t["id"])}/index.html">{esc(t["name"])}</a></td>{cells}</tr>')
+        rows += (f'<tr data-group="{" ".join(t["groups"])}" data-i="{k}" data-m="{tm}"><td class="r">'
+                 f'<a href="{root}talents/{esc(t["id"])}/index.html">{esc(t["name"])}</a></td>'
+                 f'<td class="sum">{num(tn, tm)}</td>{cells}</tr>')
     tabs = " ".join(
         f'<a class="chip" aria-pressed="{"true" if f == frame else "false"}" href="{root}{MATRIX[f]}">{esc(HOMES[f][0])}</a>'
         for f in MATRIX)
     title = f"参加表（{HOMES[frame][0]}）"
     body = (f"<h1>{esc(title)}</h1><div class=\"bar\">{tabs}</div>"
-            "<p class=\"sub\">誰がどの企画で配信したか。数字は配信の本数です。左が新しい企画です。</p>"
+            "<p class=\"sub\">誰がどの企画で配信したか。左が新しい企画です。数字は、配信の本数か合計時間（時間）を切り替えられます。</p>"
+            '<div class="bar" id="mx-mode"><span class="note">数字:</span>'
+            '<button class="chip" type="button" data-mode="c" aria-pressed="true">配信の本数</button>'
+            '<button class="chip" type="button" data-mode="h" aria-pressed="false">合計時間（時間）</button></div>'
+            '<div class="bar" id="mx-sort"><span class="note">並び順:</span>'
+            '<button class="chip" type="button" data-sort="i" aria-pressed="true">グループ順</button>'
+            '<button class="chip" type="button" data-sort="m" aria-pressed="false">合計時間の長い順</button></div>'
             + chips(order, target="mx-body")
-            + f'<div class="wide"><table class="mx"><thead><tr><th class="r">タレント</th>{head}</tr></thead>'
+            + f'<p class="note">{TOTAL_NOTE}</p>'
+            + f'<div class="wide"><table class="mx" id="mx-table"><thead><tr><th class="r">タレント</th><th>合計</th>{head}</tr></thead>'
             + f'<tbody id="mx-body">{rows}</tbody></table></div>')
-    site.page(rel, title, f"ホロライブのタレントと{HOMES[frame][0]}の参加表。タレントごとの参加企画と配信本数を一覧できます。", body)
+    site.page(rel, title, f"ホロライブのタレントと{HOMES[frame][0]}の参加表。タレントごとの参加企画と、配信の本数・合計時間を一覧できます。", body)
 
 
 def build_about(site):

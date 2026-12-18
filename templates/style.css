@@ -156,3 +156,17 @@ button.chip:disabled{opacity:.4;cursor:default}
 .btn:hover{text-decoration:none;filter:brightness(1.1)}
 .btn b{display:block;font-size:17px;line-height:1.4}
 .btn span{display:block;font-size:12px;line-height:1.5;opacity:.92;margin-top:2px}
+
+/* 配信時間の合計 */
+.wide-sm{overflow:auto;max-width:760px;border:1px solid var(--bd);border-radius:10px;background:var(--card)}
+table.tot{border-collapse:collapse;width:100%;font-size:14px}
+.tot th,.tot td{padding:5px 10px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}
+.tot thead th{position:sticky;top:0;background:var(--card);font-weight:500;font-size:12px;color:var(--mu);line-height:1.3}
+.tot .num{text-align:right;font-variant-numeric:tabular-nums}
+.tot .bc{width:40%;min-width:90px}
+.tot tfoot td{font-weight:600;border-bottom:0;background:var(--th)}
+.tbar{display:block;height:10px;min-width:2px;background:var(--ac);border-radius:5px}
+.mx .nh{display:none}
+.mx.mode-h .nc{display:none}.mx.mode-h .nh{display:inline}
+.mx td.sum{font-weight:600;background:var(--th)}
+@media (max-width:640px){.tot th,.tot td{padding:4px 6px;font-size:13px}.tot .bc{min-width:60px}}

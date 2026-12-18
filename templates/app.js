@@ -68,6 +68,29 @@
     s.addEventListener('change',function(){if(s.value)location.href=s.value;});
   });
 
+  // 参加表: 本数と合計時間の切り替え、並べ替え
+  var mxTable=d.getElementById('mx-table'),mxMode=d.getElementById('mx-mode'),mxSort=d.getElementById('mx-sort');
+  function pressOne(bar,b){each(bar.querySelectorAll('.chip'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});}
+  if(mxTable&&mxMode){
+    mxMode.addEventListener('click',function(e){
+      var b=e.target.closest('.chip');if(!b)return;
+      pressOne(mxMode,b);mxTable.classList.toggle('mode-h',b.getAttribute('data-mode')==='h');
+    });
+  }
+  if(mxTable&&mxSort){
+    mxSort.addEventListener('click',function(e){
+      var b=e.target.closest('.chip');if(!b)return;
+      pressOne(mxSort,b);
+      var key=b.getAttribute('data-sort'),body=d.getElementById('mx-body');
+      var rows=Array.prototype.slice.call(body.rows);
+      rows.sort(function(x,y){
+        var a=Number(x.getAttribute('data-'+key)),c=Number(y.getAttribute('data-'+key));
+        return key==='m'?c-a||Number(x.getAttribute('data-i'))-Number(y.getAttribute('data-i')):a-c;
+      });
+      rows.forEach(function(r){body.appendChild(r);});
+    });
+  }
+
   // 企画タイムラインと参加表のグループ絞り込み
   each(d.querySelectorAll('[data-filter-rows]'),function(bar){
     var body=d.getElementById(bar.getAttribute('data-filter-rows'));
