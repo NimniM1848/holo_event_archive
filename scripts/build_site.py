@@ -202,7 +202,7 @@ def talent_totals(vs, root, e=None, link=True) -> str:
     for r in rows:
         t = r["t"]
         name = f'<a href="{root}talents/{esc(t["id"])}/index.html">{esc(t["name"])}</a>' if link else esc(t["name"])
-        body += (f'<tr><td>{name} <span class="mu">{esc(GROUP_LABEL[t["group"]])}</span></td>'
+        body += (f'<tr style="--p:{r["m"] / top * 100:.1f}%"><td>{name} <span class="mu">{esc(GROUP_LABEL[t["group"]])}</span></td>'
                  f'<td class="num">{r["n"]}</td><td class="num">{hours_text(r["m"])}</td>'
                  + (f'<td class="num">{hours_text(r["p"]) if r["p"] else "–"}</td>' if show_prep else "")
                  + f'<td class="bc"><i class="tbar" style="width:{r["m"] / top * 100:.1f}%" aria-hidden="true"></i></td></tr>')

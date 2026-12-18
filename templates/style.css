@@ -165,8 +165,16 @@ table.tot{border-collapse:collapse;width:100%;font-size:14px}
 .tot .num{text-align:right;font-variant-numeric:tabular-nums}
 .tot .bc{width:40%;min-width:90px}
 .tot tfoot td{font-weight:600;border-bottom:0;background:var(--th)}
+.tot{--bar:color-mix(in srgb,var(--ac) 30%,transparent)}
 .tbar{display:block;height:10px;min-width:2px;background:var(--ac);border-radius:5px}
 .mx .nh{display:none}
 .mx.mode-h .nc{display:none}.mx.mode-h .nh{display:inline}
 .mx td.sum{font-weight:600;background:var(--th)}
-@media (max-width:640px){.tot th,.tot td{padding:4px 6px;font-size:13px}.tot .bc{min-width:60px}}
+/* スマホ幅: 棒の列をやめて、行の背景の色の長さで合計時間を表す */
+@media (max-width:640px){
+.tot th,.tot td{padding:6px 6px;font-size:13px}
+.tot td:first-child{white-space:normal;word-break:break-all;line-height:1.35}
+.tot td:first-child .mu{display:block;font-size:11px}
+.tot .bc{display:none}
+.tot tbody tr{background-image:linear-gradient(to right,var(--bar) var(--p),transparent var(--p))}
+}
