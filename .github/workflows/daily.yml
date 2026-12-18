@@ -41,7 +41,10 @@ jobs:
         env:
           HOLODEX_API_KEY: ${{ secrets.HOLODEX_API_KEY }}
           RECENT_DAYS: ${{ inputs.recent_days || '14' }}
-        run: python scripts/collect.py update "$RECENT_DAYS"
+        # Holodex が止まっているときも、いまあるデータでサイトを作り直して公開できるようにする
+        # （失敗は警告として残る。更新できなかった分は、次回以降の実行で取り込まれる）
+        run: |
+          python scripts/collect.py update "$RECENT_DAYS" || echo "::warning::Holodex から新着を取得できませんでした。データは更新せず、サイトだけ作り直します。"
 
       - name: data/ の変更をコミット
         run: |
