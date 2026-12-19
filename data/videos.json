@@ -116653,17 +116653,17 @@
    "start_actual": "2026-12-06T10:29:14.000Z",
    "topic_id": "minecraft",
    "mentions": [
-    "UCqm3BQLlJfvkTsX_hvm0UmA",
-    "UCGzTVXqMQHa4AgJVJIVvtDQ",
     "UCQ0UDLQCjY0rmuxCDE38FGg",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UC727SQYUvx5pDDGQpTICNWg",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg",
     "UCSjQDxud2HkAO2DVD3lwxmw",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCqm3BQLlJfvkTsX_hvm0UmA",
+    "UCK9V2B22uJYu3N7eR_BT9QA",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCK9V2B22uJYu3N7eR_BT9QA"
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg"
    ]
   },
   "Ih8XmSjpYXU": {
@@ -117036,12 +117036,12 @@
    "start_actual": "2026-12-10T11:02:19.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
     "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UC1iA6_NT4mtAcIII6ygrvCw"
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
    ],
    "prep": [
     "nenmatsu-cup-2026"
@@ -117080,12 +117080,12 @@
    "topic_id": "Mario_Kart",
    "mentions": [
     "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
     "UC8eitCE9Z6EwUCs-VUi1blg",
     "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UC5CwaMl1eIgY8h02uZw7u8A"
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC7fk0CB07ly8oSl0aqKkqFg"
    ]
   },
   "9NqIVPs_fng": {
@@ -117206,14 +117206,14 @@
    "start_actual": "2026-12-14T11:00:16.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UC9LSiN9hXI55svYEBrrK-tw",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCs9_O1tRPMQTHQ-N_L6FU2g",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UC9LSiN9hXI55svYEBrrK-tw",
-    "UCp-5t9SrOQwXMU7iIjQfARg"
+    "UCdn5BQ06XqgXoAxIhbqw5Rg"
    ]
   },
   "K8ua-bPMg1Q": {
@@ -117228,11 +117228,11 @@
    "start_actual": "2026-12-14T11:02:19.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
+    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCvaTdHTWBGv3MKj3KVqJVCw",
     "UC7fk0CB07ly8oSl0aqKkqFg",
     "UCp-5t9SrOQwXMU7iIjQfARg",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCs9_O1tRPMQTHQ-N_L6FU2g",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC-hM6YJuNYVAmUWxeIr9FeA"
@@ -117281,10 +117281,10 @@
    "start_actual": "2026-12-15T09:59:50.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UC5CwaMl1eIgY8h02uZw7u8A",
     "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+    "UC1iA6_NT4mtAcIII6ygrvCw"
    ]
   },
   "HACLEX6VvAA": {
@@ -117325,16 +117325,16 @@
    "start_actual": "2026-12-16T09:57:53.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC1DCedRgGHBdm81E1llLhOQ",
     "UC1uv2Oq6kNxgATlCiez59hw",
     "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC-hM6YJuNYVAmUWxeIr9FeA"
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCvaTdHTWBGv3MKj3KVqJVCw"
    ]
   },
   "IXYRw9AROrw": {
@@ -117344,7 +117344,7 @@
    "title": "【 #ホロ年末CUP2026 】初心者の発狂マリカトレーニングなのら!!!(・o・🍬)ぶぅん【姫森ルーナ/ホロライブ】",
    "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
    "channel_name": "Himemori Luna",
-   "duration": 21217,
+   "duration": 21172,
    "available_at": "2026-12-16T09:59:31.000Z",
    "start_actual": "2026-12-16T09:59:31.000Z",
    "topic_id": "Mario_Kart",
@@ -117407,12 +117407,11 @@
    "title": "【#ホロ年末CUP2026】大会前スクリム!!!走れるのか・・!?!?🚙【百鬼あやめ/ホロライブ】",
    "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
    "channel_name": "Nakiri Ayame",
-   "duration": 12951,
+   "duration": 12943,
    "available_at": "2026-12-16T11:59:23.000Z",
    "start_actual": "2026-12-16T11:59:23.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC1uv2Oq6kNxgATlCiez59hw",
     "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UC1DCedRgGHBdm81E1llLhOQ",
@@ -117422,7 +117421,8 @@
     "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCvaTdHTWBGv3MKj3KVqJVCw"
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCy9mgxB8pn2C4aNK_MPthDQ"
    ]
   },
   "SpdOxynnDjo": {
@@ -117437,17 +117437,17 @@
    "start_actual": "2026-12-16T12:01:50.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
     "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UC1DCedRgGHBdm81E1llLhOQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC1uv2Oq6kNxgATlCiez59hw"
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UC7fk0CB07ly8oSl0aqKkqFg"
    ]
   },
   "VoUlb8i3Uf4": {
@@ -117462,17 +117462,17 @@
    "start_actual": "2026-12-16T12:01:58.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UC1DCedRgGHBdm81E1llLhOQ",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UC1uv2Oq6kNxgATlCiez59hw",
     "UCvzGlP9oQwU--Y0r9id_jnA",
     "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UC7fk0CB07ly8oSl0aqKkqFg",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCy9mgxB8pn2C4aNK_MPthDQ"
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ"
    ]
   },
   "Y0r-3f0WE6M": {
@@ -117511,16 +117511,16 @@
    "start_actual": "2026-12-16T12:07:43.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC8eitCE9Z6EwUCs-VUi1blg"
    ]
   },
@@ -117531,22 +117531,22 @@
    "title": "【 #ホロ年末CUP2026 】本番想定スクリム!!きあい【水宮枢/ホロライブ】",
    "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
    "channel_name": "Mizumiya Su",
-   "duration": 11660,
+   "duration": 11665,
    "available_at": "2026-12-16T12:09:51.000Z",
    "start_actual": "2026-12-16T12:09:51.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UC1DCedRgGHBdm81E1llLhOQ",
     "UC7fk0CB07ly8oSl0aqKkqFg",
     "UC1uv2Oq6kNxgATlCiez59hw",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
     "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UC1iA6_NT4mtAcIII6ygrvCw"
+    "UC-hM6YJuNYVAmUWxeIr9FeA"
    ]
   },
   "o7mnbghALdo": {
@@ -117556,7 +117556,7 @@
    "title": "【 Mario Kart 8 Deluxe】Learning to drive (again) #ホロ年末CUP2026",
    "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
    "channel_name": "Koseki Bijou",
-   "duration": 11051,
+   "duration": 11057,
    "available_at": "2026-12-17T00:04:28.000Z",
    "start_actual": "2026-12-17T00:04:28.000Z",
    "topic_id": "Mario_Kart",
@@ -117587,8 +117587,8 @@
    "start_actual": "2026-12-17T09:05:28.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCFKOVgVbGmX65RxO3EtH3iw",
-    "UC-hM6YJuNYVAmUWxeIr9FeA"
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCFKOVgVbGmX65RxO3EtH3iw"
    ]
   },
   "ma3fPIQ_UTY": {
@@ -117695,17 +117695,17 @@
    "start_actual": "2026-12-17T12:03:25.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UC5CwaMl1eIgY8h02uZw7u8A",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC1iA6_NT4mtAcIII6ygrvCw"
    ]
   },
   "OknpJb8-gVc": {
@@ -117815,37 +117815,37 @@
    "start_actual": "2026-12-18T09:30:12.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1uv2Oq6kNxgATlCiez59hw",
-    "UCdXAk5MpyLD8594lm_OvtGQ",
-    "UCa9Y57gfeY0Zro_noHRVrnw",
-    "UC727SQYUvx5pDDGQpTICNWg",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UC9LSiN9hXI55svYEBrrK-tw",
-    "UC6eWCld0KwmyHFbAqK3V-Rw",
-    "UCdyqAaZDKHXg4Ahi7VENThQ",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UC9p_lqQ0FEDz327Vgf5JwqA",
     "UC8rcEBzJSleTkf_-agPM20g",
     "UCt9H_RpQzhxzlyBxFqrdHqA",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCGzTVXqMQHa4AgJVJIVvtDQ",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UCAWSyEs_Io8MtpY3m-zqILA",
-    "UCFKOVgVbGmX65RxO3EtH3iw",
-    "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCdXAk5MpyLD8594lm_OvtGQ",
+    "UC9LSiN9hXI55svYEBrrK-tw",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCa9Y57gfeY0Zro_noHRVrnw",
     "UC5CwaMl1eIgY8h02uZw7u8A",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-    "UCQ0UDLQCjY0rmuxCDE38FGg",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
     "UCtyWhCj3AqKh2dXctLkDtng",
-    "UCL_qhgtOy0dy1Agp8vkySQg"
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UCQ0UDLQCjY0rmuxCDE38FGg",
+    "UCL_qhgtOy0dy1Agp8vkySQg",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCdyqAaZDKHXg4Ahi7VENThQ",
+    "UC6eWCld0KwmyHFbAqK3V-Rw",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCFKOVgVbGmX65RxO3EtH3iw",
+    "UCAWSyEs_Io8MtpY3m-zqILA"
    ]
   },
   "9-Za9JK2LB4": {
@@ -117968,6 +117968,7 @@
    "start_actual": "2026-12-18T09:33:16.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
+    "UC1uv2Oq6kNxgATlCiez59hw",
     "UCKMWFR6lAstLa7Vbf5dH7ig"
    ]
   },
@@ -118067,8 +118068,8 @@
    "start_actual": "2026-12-18T10:00:07.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UCKMWFR6lAstLa7Vbf5dH7ig",
-    "UC1uv2Oq6kNxgATlCiez59hw"
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UCKMWFR6lAstLa7Vbf5dH7ig"
    ]
   },
   "BiFPBVcznGo": {
@@ -118271,6 +118272,38 @@
     "UCKMWFR6lAstLa7Vbf5dH7ig"
    ]
   },
+  "NNzAsHs_rBk": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 】Bグループ本番!!きあい【水宮枢/ホロライブ】",
+   "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+   "channel_name": "Mizumiya Su",
+   "duration": 3746,
+   "available_at": "2026-12-18T13:46:00.000Z",
+   "start_actual": "2026-12-18T13:46:00.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC1uv2Oq6kNxgATlCiez59hw"
+   ]
+  },
+  "G7tnScJhR-U": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026 part2】決勝視点!優勝するにぇえええええええ!動画アーカイブ!!!!!!!!【ホロライブ/さくらみこ】",
+   "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+   "channel_name": "Sakura Miko",
+   "duration": 2661,
+   "available_at": "2026-12-18T14:11:53.000Z",
+   "start_actual": "2026-12-18T14:11:53.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC1uv2Oq6kNxgATlCiez59hw"
+   ]
+  },
   "N2ceXGfhRto": {
    "events": {
     "nenmatsu-cup-2026": "confirmed"
@@ -118278,41 +118311,356 @@
    "title": "【 #ホロ年末CUP2026 】来年に力を備えろ🔥 予選後半戦・決勝戦【全体視点有/常闇トワ・輪堂千速 】",
    "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
    "channel_name": "Tokoyami Towa",
-   "duration": 0,
+   "duration": 5394,
    "available_at": "2026-12-19T09:00:08.000Z",
    "start_actual": "2026-12-19T09:00:08.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
     "UCt9H_RpQzhxzlyBxFqrdHqA",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
     "UCvaTdHTWBGv3MKj3KVqJVCw",
     "UCdn5BQ06XqgXoAxIhbqw5Rg",
     "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UCdyqAaZDKHXg4Ahi7VENThQ",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
     "UCFKOVgVbGmX65RxO3EtH3iw",
+    "UCQ0UDLQCjY0rmuxCDE38FGg",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UCL_qhgtOy0dy1Agp8vkySQg",
     "UC727SQYUvx5pDDGQpTICNWg",
-    "UCGzTVXqMQHa4AgJVJIVvtDQ",
     "UCKMWFR6lAstLa7Vbf5dH7ig",
     "UCvzGlP9oQwU--Y0r9id_jnA",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "UCL_qhgtOy0dy1Agp8vkySQg",
     "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg",
-    "UC5CwaMl1eIgY8h02uZw7u8A",
-    "UCQ0UDLQCjY0rmuxCDE38FGg",
     "UC1DCedRgGHBdm81E1llLhOQ",
-    "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UCdXAk5MpyLD8594lm_OvtGQ",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
     "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UCtyWhCj3AqKh2dXctLkDtng",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
     "UC6eWCld0KwmyHFbAqK3V-Rw",
     "UCAWSyEs_Io8MtpY3m-zqILA",
     "UCa9Y57gfeY0Zro_noHRVrnw",
     "UC9LSiN9hXI55svYEBrrK-tw",
+    "UCGzTVXqMQHa4AgJVJIVvtDQ",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
     "UC8rcEBzJSleTkf_-agPM20g",
-    "UC-hM6YJuNYVAmUWxeIr9FeA"
+    "UCtyWhCj3AqKh2dXctLkDtng"
+   ]
+  },
+  "fDHG1c-OzPw": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 マインクラフト/#ホロ幸運研究所 】幸運猫ですこんばんは🍙👍【 猫又おかゆ視点/ホロライブ 】",
+   "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+   "channel_name": "Nekomata Okayu",
+   "duration": 9212,
+   "available_at": "2026-12-19T11:00:26.000Z",
+   "start_actual": "2026-12-19T11:00:26.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "hReJcn6vJdg": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】ここは幸せになれる場所・・?すちゃ企画楽しみ✨【響咲リオナ ホロライブ】",
+   "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+   "channel_name": "Isaki Riona",
+   "duration": 10248,
+   "available_at": "2026-12-19T11:00:32.000Z",
+   "start_actual": "2026-12-19T11:00:32.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "5CumhTtWF-Y": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "わしより運いいホロメン見つける #ホロ幸運研究所【Minecraft/ホロライブ/熱千めら】",
+   "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+   "channel_name": "Achichi Mela",
+   "duration": 9443,
+   "available_at": "2026-12-19T11:00:45.000Z",
+   "start_actual": "2026-12-19T11:00:45.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "9E0QAdJiYIo": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】ここで使わずどこで使うんだ、この運を!!!!【風真いろは/ホロライブ】",
+   "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+   "channel_name": "Kazama Iroha",
+   "duration": 8769,
+   "available_at": "2026-12-19T11:00:47.000Z",
+   "start_actual": "2026-12-19T11:00:47.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "z2Gdu35dSiI": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 #ホロ幸運研究所 | Minecraft 】こりは…一体何なのら…???(・o・🍬)【姫森ルーナ/ホロライブ】",
+   "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
+   "channel_name": "Himemori Luna",
+   "duration": 8998,
+   "available_at": "2026-12-19T11:00:52.000Z",
+   "start_actual": "2026-12-19T11:00:52.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "J-LBAK1AYYA": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 #ホロ幸運研究所 】神視点✨マイクラ企画本番#1【水宮枢/ホロライブ】",
+   "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+   "channel_name": "Mizumiya Su",
+   "duration": 8945,
+   "available_at": "2026-12-19T11:00:54.000Z",
+   "start_actual": "2026-12-19T11:00:54.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCUKD-uaobj9jiqB-VXt71mA",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UCROQtXcp2loQEmvpe5rhJzQ",
+    "UCDqI2jOz0weumE8s7paEk6g",
+    "UCvN5h1ShZtc7nly3pezRayg",
+    "UC9LSiN9hXI55svYEBrrK-tw",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCa9Y57gfeY0Zro_noHRVrnw",
+    "UCtyWhCj3AqKh2dXctLkDtng",
+    "UCAWSyEs_Io8MtpY3m-zqILA",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCQ0UDLQCjY0rmuxCDE38FGg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCvzGlP9oQwU--Y0r9id_jnA"
+   ]
+  },
+  "ifGSIlYODVA": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【Minecraft/ #ホロ幸運研究所 】今年最後の運試しにきたお【ロボ子さん/ホロライブ】",
+   "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
+   "channel_name": "Robocosan",
+   "duration": 8724,
+   "available_at": "2026-12-19T11:00:55.000Z",
+   "start_actual": "2026-12-19T11:00:55.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "MEtRzRfTrXQ": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】幸運研究所!?幸運なりたいです!!!!!!【#輪堂千速 / #hololive #FLOWGLOW 】",
+   "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+   "channel_name": "Rindo Chihaya",
+   "duration": 8929,
+   "available_at": "2026-12-19T11:00:57.000Z",
+   "start_actual": "2026-12-19T11:00:57.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "QxCB_K8as94": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】運は実力でねじ伏せます!【ホロライブ/夏色まつり】",
+   "channel_id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+   "channel_name": "Natsuiro Matsuri",
+   "duration": 8903,
+   "available_at": "2026-12-19T11:01:02.000Z",
+   "start_actual": "2026-12-19T11:01:02.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "1Bz4bbNeM6I": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【MINECRAFT】LUCKIEST AUTOMATON IN EXISTENCE【#ホロ幸運研究所】",
+   "channel_id": "UCvN5h1ShZtc7nly3pezRayg",
+   "channel_name": "Cecilia Immergreen",
+   "duration": 9783,
+   "available_at": "2026-12-19T11:01:04.000Z",
+   "start_actual": "2026-12-19T11:01:04.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "FFSQWjZnH1A": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】幸運力が足りないなら拳で解決しましょうね【一条莉々華/hololive ReGLOSS】",
+   "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+   "channel_name": "Ichijou Ririka",
+   "duration": 8623,
+   "available_at": "2026-12-19T11:01:06.000Z",
+   "start_actual": "2026-12-19T11:01:06.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "ykQg3EKKTaA": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】幸 運 鴨 【ホロライブ/大空スバル】",
+   "channel_id": "UCvzGlP9oQwU--Y0r9id_jnA",
+   "channel_name": "Oozora Subaru",
+   "duration": 8950,
+   "available_at": "2026-12-19T11:01:14.000Z",
+   "start_actual": "2026-12-19T11:01:14.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "M6-VCnoeq-4": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】How (Un)Lucky Today....",
+   "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
+   "channel_name": "Ninomae Ina'nis",
+   "duration": 8580,
+   "available_at": "2026-12-19T11:01:36.000Z",
+   "start_actual": "2026-12-19T11:01:36.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "Y68SoknZFv4": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】今日はそぴあが被験者に!?!?!?【宙科そぴあ/ホロライブ/アソビ★まわり隊!】",
+   "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
+   "channel_name": "Sorashina Sopia",
+   "duration": 9303,
+   "available_at": "2026-12-19T11:01:38.000Z",
+   "start_actual": "2026-12-19T11:01:38.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "dabPXAppHa8": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【#ホロ幸運研究所】幸 運 巫 女【ホロライブ/さくらみこ】",
+   "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+   "channel_name": "Sakura Miko",
+   "duration": 8693,
+   "available_at": "2026-12-19T11:01:39.000Z",
+   "start_actual": "2026-12-19T11:01:39.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "fzOmYrKDHJg": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【Minecraft/#ホロ幸運研究所】運に愛されし者【獅白ぼたん/ホロライブ】",
+   "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+   "channel_name": "Shishiro Botan",
+   "duration": 8692,
+   "available_at": "2026-12-19T11:01:50.000Z",
+   "start_actual": "2026-12-19T11:01:50.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "LWOM6SrxCdQ": {
+   "events": {
+    "lucky-laboratory": "auto"
+   },
+   "title": "【 #ホロ幸運研究所 】一体何が起こるのじゃ・・・・・・【 桃鈴ねね / hololive 】",
+   "channel_id": "UCAWSyEs_Io8MtpY3m-zqILA",
+   "channel_name": "Momosuzu Nene",
+   "duration": 8657,
+   "available_at": "2026-12-19T11:01:56.000Z",
+   "start_actual": "2026-12-19T11:01:56.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A"
+   ]
+  },
+  "CsxDayw8s4s": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【#ホロ年末CUP2026】準優勝したぞおおおお!!決勝の余視点みんなで観よう!!【百鬼あやめ/ホロライブ】",
+   "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
+   "channel_name": "Nakiri Ayame",
+   "duration": 8010,
+   "available_at": "2026-12-19T12:00:14.000Z",
+   "start_actual": "2026-12-19T12:00:14.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": []
+  },
+  "i3LAcSeVznY": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "#ホロ年末CUP2026 幻の大会本番、ぺこら視点!ぺこ!【ホロライブ/兎田ぺこら】",
+   "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
+   "channel_name": "Usada Pekora",
+   "duration": 9772,
+   "available_at": "2026-12-19T12:01:06.000Z",
+   "start_actual": "2026-12-19T12:01:06.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UC1uv2Oq6kNxgATlCiez59hw",
+    "UCKMWFR6lAstLa7Vbf5dH7ig"
+   ]
+  },
+  "YKnBPjfdo_Q": {
+   "events": {
+    "nenmatsu-cup-2026": "auto"
+   },
+   "title": "【 #ホロ年末CUP2026】決勝みこ視点同時視聴するぜ~~~~~~!!!【ホロライブ/さくらみこ】",
+   "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+   "channel_name": "Sakura Miko",
+   "duration": 3263,
+   "available_at": "2026-12-19T14:04:30.000Z",
+   "start_actual": "2026-12-19T14:04:30.000Z",
+   "topic_id": "Mario_Kart",
+   "mentions": [
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC1uv2Oq6kNxgATlCiez59hw"
    ]
   }
  }
