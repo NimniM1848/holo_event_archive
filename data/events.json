@@ -1997,7 +1997,7 @@
    "frame": "tournament",
    "game": "mariokart",
    "start": "2026-12-18",
-   "end": "2026-12-18",
+   "end": "2026-12-19",
    "prep_start": "2026-11-18",
    "closed": false,
    "hashtags": [
@@ -2013,7 +2013,7 @@
    "sources": [
     "https://holoch.blog.jp/archives/31916675.html"
    ],
-   "note": "prep_start はユーザーの指定(2026-11-18)。以前は11/29"
+   "note": "prep_start はユーザーの指定(2026-11-18)。以前は11/29 end は12/19(トラブルで中止になった続きが12/19にプレミア公開された。ユーザーの指定)"
   }
  ]
 }
