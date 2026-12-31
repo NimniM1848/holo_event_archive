@@ -118700,6 +118700,248 @@
    "start_actual": "2026-12-27T10:00:33.000Z",
    "topic_id": "minecraft",
    "mentions": []
+  },
+  "1IrQehBmQZI": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【Minecraft】ホロ鉄千にむけサバイバル思い出し1時間【水宮枢/ホロライブ】",
+   "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+   "channel_name": "Mizumiya Su",
+   "duration": 4323,
+   "available_at": "2026-12-30T10:00:27.000Z",
+   "start_actual": "2026-12-30T10:00:27.000Z",
+   "topic_id": "minecraft",
+   "mentions": []
+  },
+  "TMDk6YEYD2g": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【 #ホロ鉄千 】鉄を1000個集めたら美味しいものが食べられるんですよね?【一条莉々華/hololive ReGLOSS】",
+   "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
+   "channel_name": "Ichijou Ririka",
+   "duration": 10086,
+   "available_at": "2026-12-30T11:59:34.000Z",
+   "start_actual": "2026-12-30T11:59:34.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "uNZkL4AIRDA": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【 #ホロ鉄千 】初鉄千!ねねちそぴたんと鉄ホリホリ✨【響咲リオナ/ホロライブ】",
+   "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
+   "channel_name": "Isaki Riona",
+   "duration": 8153,
+   "available_at": "2026-12-30T12:00:18.000Z",
+   "start_actual": "2026-12-30T12:00:18.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCROQtXcp2loQEmvpe5rhJzQ",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "C7qj32DDHZ8": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【#ホロ鉄千】理系チーム、見参!!!!【宙科そぴあ/ホロライブ/アソビ★まわり隊!】",
+   "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
+   "channel_name": "Sorashina Sopia",
+   "duration": 9064,
+   "available_at": "2026-12-30T12:00:23.000Z",
+   "start_actual": "2026-12-30T12:00:23.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UC9LSiN9hXI55svYEBrrK-tw",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "XQQJTOAkofw": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【#ホロ鉄千】鉄を1000個掘る!!!!!!!!!!!!!!【輪堂千速 / #hololive #FLOWGLOW 】",
+   "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+   "channel_name": "Rindo Chihaya",
+   "duration": 11026,
+   "available_at": "2026-12-30T12:00:36.000Z",
+   "start_actual": "2026-12-30T12:00:36.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCUKD-uaobj9jiqB-VXt71mA",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UCy9mgxB8pn2C4aNK_MPthDQ"
+   ]
+  },
+  "bOU1ay_xOKg": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【ホロ鉄千】Minecraftで鉄を1000個掘るのじゃ!!!【熱千めら/ホロライブ】",
+   "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
+   "channel_name": "Achichi Mela",
+   "duration": 7889,
+   "available_at": "2026-12-30T12:00:37.000Z",
+   "start_actual": "2026-12-30T12:00:37.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCUKD-uaobj9jiqB-VXt71mA",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "TO5QCFV3Lcc": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【 #ホロ鉄千 】チーム弐!!!鉄を集めろおおお!!!【音乃瀬奏】#ReGLOSS",
+   "channel_id": "UCWQtYtq9EOB4-I5P-3fh8lA",
+   "channel_name": "Otonose Kanade",
+   "duration": 7882,
+   "available_at": "2026-12-30T12:01:02.000Z",
+   "start_actual": "2026-12-30T12:01:02.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCtyWhCj3AqKh2dXctLkDtng",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "5kf1SGQya0I": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【#ホロ鉄千】年末の鉄千で優勝するんは俺や!!!!【ホロライブ/白上フブキ】",
+   "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "channel_name": "Shirakami Fubuki",
+   "duration": 8044,
+   "available_at": "2026-12-30T12:01:08.000Z",
+   "start_actual": "2026-12-30T12:01:08.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCUKD-uaobj9jiqB-VXt71mA",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "Ev_tHeH_uJM": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【Minecraft】#ホロ鉄千 そこに鉄があるから【獅白ぼたん/ホロライブ】【獅白ぼたん/ホロライブ】",
+   "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
+   "channel_name": "Shishiro Botan",
+   "duration": 8046,
+   "available_at": "2026-12-30T12:01:22.000Z",
+   "start_actual": "2026-12-30T12:01:22.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "7lNx_s2cCTY": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【 #ホロ鉄千 】チーム弐❕Minecraft今年も鉄掘る【水宮枢/ホロライブ】",
+   "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+   "channel_name": "Mizumiya Su",
+   "duration": 7890,
+   "available_at": "2026-12-30T12:01:29.000Z",
+   "start_actual": "2026-12-30T12:01:29.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCtyWhCj3AqKh2dXctLkDtng",
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "OAON9AIGCr4": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【#ホロ鉄千】チーム対抗鉄千🔥~年の瀬に鉄を掘る人達~【風真いろは/ホロライブ】",
+   "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+   "channel_name": "Kazama Iroha",
+   "duration": 7844,
+   "available_at": "2026-12-30T12:01:35.000Z",
+   "start_actual": "2026-12-30T12:01:35.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+    "UCZLZ8Jjx_RN2CXloOmgTHVg",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCy9mgxB8pn2C4aNK_MPthDQ",
+    "UCSjQDxud2HkAO2DVD3lwxmw",
+    "UC9LSiN9hXI55svYEBrrK-tw",
+    "UCWQtYtq9EOB4-I5P-3fh8lA",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCtyWhCj3AqKh2dXctLkDtng",
+    "UCAWSyEs_Io8MtpY3m-zqILA",
+    "UCUKD-uaobj9jiqB-VXt71mA",
+    "UCROQtXcp2loQEmvpe5rhJzQ",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCP0BspO_AMEe3aQqqpo89Dg",
+    "UCYz_5n-uDuChHtLo7My1HnQ"
+   ]
+  },
+  "3xbAqlDeVNA": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【Minecraft】#ホロ鉄千 掘って、掘って、掘りまくれ~~!!!【百灯キョーコ/ホロライブ/アソビ★まわり隊!】",
+   "channel_id": "UCSjQDxud2HkAO2DVD3lwxmw",
+   "channel_name": "Hyakuto Kyoko",
+   "duration": 7634,
+   "available_at": "2026-12-30T12:05:30.000Z",
+   "start_actual": "2026-12-30T12:05:30.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCZLZ8Jjx_RN2CXloOmgTHVg",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
+  },
+  "V_jmPnFym4w": {
+   "events": {
+    "server-new": "auto"
+   },
+   "title": "【#ホロ鉄千】お姉さんチームだと思っています!!頑張ります!!!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊!】 #ホロライブ #アソビまわり隊  #つづり配達中",
+   "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
+   "channel_name": "Suzuna Tsuzuri",
+   "duration": 7520,
+   "available_at": "2026-12-30T12:07:07.000Z",
+   "start_actual": "2026-12-30T12:07:07.000Z",
+   "topic_id": "minecraft",
+   "mentions": [
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UCUKD-uaobj9jiqB-VXt71mA",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ"
+   ]
   }
  }
 }
