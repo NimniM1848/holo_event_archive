@@ -118065,8 +118065,8 @@
    "start_actual": "2026-12-18T10:00:07.000Z",
    "topic_id": "Mario_Kart",
    "mentions": [
-    "UC1uv2Oq6kNxgATlCiez59hw",
-    "UCKMWFR6lAstLa7Vbf5dH7ig"
+    "UCKMWFR6lAstLa7Vbf5dH7ig",
+    "UC1uv2Oq6kNxgATlCiez59hw"
    ]
   },
   "BiFPBVcznGo": {
@@ -118314,35 +118314,35 @@
    "topic_id": "Mario_Kart",
    "mentions": [
     "UCGzTVXqMQHa4AgJVJIVvtDQ",
-    "UC8rcEBzJSleTkf_-agPM20g",
-    "UC-hM6YJuNYVAmUWxeIr9FeA",
-    "UC9LSiN9hXI55svYEBrrK-tw",
-    "UCa9Y57gfeY0Zro_noHRVrnw",
-    "UCAWSyEs_Io8MtpY3m-zqILA",
-    "UC6eWCld0KwmyHFbAqK3V-Rw",
-    "UCjk2nKmHzgH5Xy-C5qYRd5A",
-    "UC7fk0CB07ly8oSl0aqKkqFg",
-    "UC8eitCE9Z6EwUCs-VUi1blg",
-    "UCdXAk5MpyLD8594lm_OvtGQ",
-    "UC1DCedRgGHBdm81E1llLhOQ",
     "UCy9mgxB8pn2C4aNK_MPthDQ",
-    "UCQ0UDLQCjY0rmuxCDE38FGg",
-    "UC5CwaMl1eIgY8h02uZw7u8A",
-    "UCp-5t9SrOQwXMU7iIjQfARg",
-    "UCMwGHR0BTZuLsmjY_NT5Pwg",
-    "UC1iA6_NT4mtAcIII6ygrvCw",
-    "UCL_qhgtOy0dy1Agp8vkySQg",
-    "UC_vMYWcDjmfdpH6r4TTn1MQ",
-    "UCtyWhCj3AqKh2dXctLkDtng",
-    "UCt9H_RpQzhxzlyBxFqrdHqA",
-    "UCvaTdHTWBGv3MKj3KVqJVCw",
-    "UCdn5BQ06XqgXoAxIhbqw5Rg",
-    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
     "UCdyqAaZDKHXg4Ahi7VENThQ",
-    "UCFKOVgVbGmX65RxO3EtH3iw",
-    "UC727SQYUvx5pDDGQpTICNWg",
     "UCKMWFR6lAstLa7Vbf5dH7ig",
-    "UCvzGlP9oQwU--Y0r9id_jnA"
+    "UC8rcEBzJSleTkf_-agPM20g",
+    "UCL_qhgtOy0dy1Agp8vkySQg",
+    "UC6eWCld0KwmyHFbAqK3V-Rw",
+    "UCMwGHR0BTZuLsmjY_NT5Pwg",
+    "UCtyWhCj3AqKh2dXctLkDtng",
+    "UC8eitCE9Z6EwUCs-VUi1blg",
+    "UC9LSiN9hXI55svYEBrrK-tw",
+    "UC727SQYUvx5pDDGQpTICNWg",
+    "UCp-5t9SrOQwXMU7iIjQfARg",
+    "UCt9H_RpQzhxzlyBxFqrdHqA",
+    "UC-hM6YJuNYVAmUWxeIr9FeA",
+    "UCdn5BQ06XqgXoAxIhbqw5Rg",
+    "UCjk2nKmHzgH5Xy-C5qYRd5A",
+    "UCQ0UDLQCjY0rmuxCDE38FGg",
+    "UC1iA6_NT4mtAcIII6ygrvCw",
+    "UCdXAk5MpyLD8594lm_OvtGQ",
+    "UCvzGlP9oQwU--Y0r9id_jnA",
+    "UCvaTdHTWBGv3MKj3KVqJVCw",
+    "UCAWSyEs_Io8MtpY3m-zqILA",
+    "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+    "UC1DCedRgGHBdm81E1llLhOQ",
+    "UCa9Y57gfeY0Zro_noHRVrnw",
+    "UC7fk0CB07ly8oSl0aqKkqFg",
+    "UC_vMYWcDjmfdpH6r4TTn1MQ",
+    "UC5CwaMl1eIgY8h02uZw7u8A",
+    "UCFKOVgVbGmX65RxO3EtH3iw"
    ]
   },
   "fDHG1c-OzPw": {
@@ -118942,6 +118942,19 @@
     "UCUKD-uaobj9jiqB-VXt71mA",
     "UC_vMYWcDjmfdpH6r4TTn1MQ"
    ]
+  },
+  "sQ-tslGeRQA": {
+   "events": {
+    "server-new": "pending"
+   },
+   "title": "★★★ 2027の運試しハードコアマイクラ!! ★★★",
+   "channel_id": "UCvaTdHTWBGv3MKj3KVqJVCw",
+   "channel_name": "Nekomata Okayu",
+   "duration": 27064,
+   "available_at": "2026-12-31T16:00:07.000Z",
+   "start_actual": "2026-12-31T16:00:07.000Z",
+   "topic_id": "minecraft",
+   "mentions": []
   }
  }
 }
